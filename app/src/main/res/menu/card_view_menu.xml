@@ -22,6 +22,12 @@
 
         <menu>
             <item
+                android:id="@+id/action_edit"
+                android:title="@string/edit"
+                android:visible="false"
+                app:showAsAction="never"/>
+
+            <item
                 android:id="@+id/action_archive"
                 android:title="@string/archive"
                 app:showAsAction="never"/>
