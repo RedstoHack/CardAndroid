@@ -347,4 +347,13 @@
     <string name="wear_bt_critical_error_channel_name">Erro crítico ao sincronizar con Wear OS</string>
     <string name="android_blocked_startup">Android bloqueou o inicio do servizo Wear OS</string>
     <string name="view_more">Ver máis</string>
+    <string name="settings_volume_keys_delay">Atraso ao cambiar cos botóns de volume (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Tempo mínimo en milisegundos tras abrir unha tarxeta antes de que os botóns de volume poidan volver cambiar de tarxeta. Actualmente: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Introduce un número de 0 a 10000</string>
+    <string name="card_size_title">Tamaño de visualización da tarxeta</string>
+    <string name="card_size_barcode_width">Largura do código de barras / QR: %d%%</string>
+    <string name="card_size_barcode_height">Altura do código de barras / QR: %d%%</string>
+    <string name="card_size_header_width">Largura da cabeceira da tarxeta: %d%%</string>
+    <string name="card_size_header_height">Altura da cabeceira da tarxeta: %d%%</string>
+    <string name="card_size_reset">Restablecer tamaños</string>
 </resources>

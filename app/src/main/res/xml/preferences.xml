@@ -83,6 +83,15 @@
             app:iconSpaceReserved="false"
             app:singleLineTitle="false" />
 
+        <EditTextPreference
+            android:defaultValue="500"
+            android:key="@string/settings_key_volume_keys_delay"
+            android:dependency="@string/settings_key_use_volume_keys_navigation"
+            android:title="@string/settings_volume_keys_delay"
+            android:dialogTitle="@string/settings_volume_keys_delay"
+            app:iconSpaceReserved="false"
+            app:singleLineTitle="false" />
+
         <SwitchPreferenceCompat
             android:widgetLayout="@layout/preference_material_switch"
             android:defaultValue="true"

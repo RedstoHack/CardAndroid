@@ -334,4 +334,13 @@
     <string name="wear_bt_pairing_allowed"><xliff:g>%1$s</xliff:g> тепер дозволено синхронізацію.</string>
     <string name="wear_bt_pairing_blocked"><xliff:g>%1$s</xliff:g> було заблоковано.</string>
     <string name="wear_bt_pairing_mismatch_title">Новий запит на авторизацію від <xliff:g>%1$s</xliff:g></string>
+    <string name="settings_volume_keys_delay">Затримка перемикання кнопками гучності (мс)</string>
+    <string name="settings_volume_keys_delay_summary">Мінімальний час у мілісекундах після відкриття картки, перш ніж кнопки гучності знову зможуть перемикати картки. Зараз: %s мс</string>
+    <string name="settings_volume_keys_delay_invalid">Введіть число від 0 до 10000</string>
+    <string name="card_size_title">Розмір відображення картки</string>
+    <string name="card_size_barcode_width">Ширина штрихкоду / QR: %d%%</string>
+    <string name="card_size_barcode_height">Висота штрихкоду / QR: %d%%</string>
+    <string name="card_size_header_width">Ширина заголовка картки: %d%%</string>
+    <string name="card_size_header_height">Висота заголовка картки: %d%%</string>
+    <string name="card_size_reset">Скинути розміри</string>
 </resources>

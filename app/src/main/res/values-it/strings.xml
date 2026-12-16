@@ -355,4 +355,13 @@
         <item quantity="many"><xliff:g>%d</xliff:g> dispositivi bloccati</item>
         <item quantity="other"><xliff:g>%d</xliff:g> dispositivi bloccati</item>
     </plurals>
+    <string name="settings_volume_keys_delay">Ritardo del cambio con i pulsanti del volume (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Tempo minimo in millisecondi dopo l\'apertura di una carta prima che i pulsanti del volume possano cambiare di nuovo carta. Attuale: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Inserisci un numero da 0 a 10000</string>
+    <string name="card_size_title">Dimensione di visualizzazione della carta</string>
+    <string name="card_size_barcode_width">Larghezza del codice a barre / QR: %d%%</string>
+    <string name="card_size_barcode_height">Altezza del codice a barre / QR: %d%%</string>
+    <string name="card_size_header_width">Larghezza dell\'intestazione della carta: %d%%</string>
+    <string name="card_size_header_height">Altezza dell\'intestazione della carta: %d%%</string>
+    <string name="card_size_reset">Ripristina dimensioni</string>
 </resources>

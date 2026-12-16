@@ -269,4 +269,13 @@
     <string name="useBackImage">Uzi la malantaŭan bildon</string>
     <string name="useFrontImage">Uzi la antaŭan bildon</string>
     <string name="settings_disable_nfc_while_viewing_card">Paŭzigi NFC</string>
+    <string name="settings_volume_keys_delay">Prokrasto de ŝanĝo per laŭtecaj butonoj (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimuma tempo en milisekundoj post malfermo de karto, antaŭ ol la laŭtecaj butonoj povos denove ŝanĝi kartojn. Nun: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Enigu nombron de 0 ĝis 10000</string>
+    <string name="card_size_title">Montra grandeco de la karto</string>
+    <string name="card_size_barcode_width">Larĝo de strekkodo / QR: %d%%</string>
+    <string name="card_size_barcode_height">Alto de strekkodo / QR: %d%%</string>
+    <string name="card_size_header_width">Larĝo de la kartokapo: %d%%</string>
+    <string name="card_size_header_height">Alto de la kartokapo: %d%%</string>
+    <string name="card_size_reset">Restarigi grandecojn</string>
 </resources>

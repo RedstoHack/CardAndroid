@@ -4,4 +4,13 @@
     <string name="action_add">Ychwanegu</string>
     <string name="action_search">Chwilio</string>
     <string name="noMatchingGiftCards">Nid oedd hyd i unrhyw beth. Ceisiwch newid eich chwiliad.</string>
+    <string name="settings_volume_keys_delay">Oedi newid gyda botymau cyfaint (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Yr amser lleiaf mewn milieiliadau ar ôl agor cerdyn cyn y gall botymau cyfaint newid cardiau eto. Ar hyn o bryd: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Rhowch rif rhwng 0 a 10000</string>
+    <string name="card_size_title">Maint arddangos y cerdyn</string>
+    <string name="card_size_barcode_width">Lled y cod bar / QR: %d%%</string>
+    <string name="card_size_barcode_height">Uchder y cod bar / QR: %d%%</string>
+    <string name="card_size_header_width">Lled pennawd y cerdyn: %d%%</string>
+    <string name="card_size_header_height">Uchder pennawd y cerdyn: %d%%</string>
+    <string name="card_size_reset">Ailosod meintiau</string>
 </resources>

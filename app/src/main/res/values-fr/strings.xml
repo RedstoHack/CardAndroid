@@ -356,4 +356,13 @@
     <string name="wear_bt_pairing_mismatch_message">Cet appareil était autorisé précédemment mais affiche maintenant un jeton d\'identité différent. Cela arrive lorsque l\'appli Wear OS est réinstallée ou ses données sont supprimées. Cela peut aussi indiquer une tentative d\'usurpation d\'adresse MAC du Bluetooth.\n\nAcceptez uniquement si vous avez récemment réinstallée l\'appli Catima Wear OS sur cette montre.</string>
     <string name="android_blocked_startup">Android a bloqué le démarrage du service Wear OS</string>
     <string name="view_more">Voir plus</string>
+    <string name="settings_volume_keys_delay">Délai de changement avec les boutons de volume (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Durée minimale en millisecondes après l\'ouverture d\'une carte avant que les boutons de volume puissent à nouveau changer de carte. Actuellement : %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Saisissez un nombre de 0 à 10000</string>
+    <string name="card_size_title">Taille d\'affichage de la carte</string>
+    <string name="card_size_barcode_width">Largeur du code-barres / QR : %d%%</string>
+    <string name="card_size_barcode_height">Hauteur du code-barres / QR : %d%%</string>
+    <string name="card_size_header_width">Largeur de l\'en-tête de la carte : %d%%</string>
+    <string name="card_size_header_height">Hauteur de l\'en-tête de la carte : %d%%</string>
+    <string name="card_size_reset">Réinitialiser les tailles</string>
 </resources>

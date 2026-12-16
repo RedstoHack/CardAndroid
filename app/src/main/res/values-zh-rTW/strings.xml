@@ -339,4 +339,13 @@
     </plurals>
     <string name="android_blocked_startup">Android 阻擋了啟動 Wear OS 服務</string>
     <string name="view_more">查看更多</string>
+    <string name="settings_volume_keys_delay">音量鍵切換延遲（毫秒）</string>
+    <string name="settings_volume_keys_delay_summary">開啟卡片後，音量鍵可再次切換卡片之前的最短時間（毫秒）。目前：%s 毫秒</string>
+    <string name="settings_volume_keys_delay_invalid">請輸入 0 到 10000 之間的數字</string>
+    <string name="card_size_title">卡片顯示大小</string>
+    <string name="card_size_barcode_width">條碼 / QR 碼寬度：%d%%</string>
+    <string name="card_size_barcode_height">條碼 / QR 碼高度：%d%%</string>
+    <string name="card_size_header_width">卡片標題列寬度：%d%%</string>
+    <string name="card_size_header_height">卡片標題列高度：%d%%</string>
+    <string name="card_size_reset">重設大小</string>
 </resources>

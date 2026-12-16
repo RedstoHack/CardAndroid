@@ -339,4 +339,13 @@
     <string name="wear_bt_critical_error_channel_name">Wear OS 同期の深刻なエラー</string>
     <string name="android_blocked_startup">AndroidがWear OSサービスの開始を妨げています</string>
     <string name="view_more">さらに表示</string>
+    <string name="settings_volume_keys_delay">音量ボタンで切り替える際の遅延（ms）</string>
+    <string name="settings_volume_keys_delay_summary">カードを開いてから、音量ボタンで再びカードを切り替えられるようになるまでの最短時間（ミリ秒）。現在: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0〜10000 の数値を入力してください</string>
+    <string name="card_size_title">カードの表示サイズ</string>
+    <string name="card_size_barcode_width">バーコード / QR の幅：%d%%</string>
+    <string name="card_size_barcode_height">バーコード / QR の高さ：%d%%</string>
+    <string name="card_size_header_width">カードヘッダーの幅：%d%%</string>
+    <string name="card_size_header_height">カードヘッダーの高さ：%d%%</string>
+    <string name="card_size_reset">サイズをリセット</string>
 </resources>

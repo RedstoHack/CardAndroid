@@ -333,4 +333,13 @@
     <string name="wear_bt_pairing_channel_name">Сдвояване на Wear OS устройство</string>
     <string name="wear_bt_pairing_title">Устройството с Wear OS иска синхронизиране</string>
     <string name="wear_bt_critical_error_channel_name">Критична грешка на Wear OS при синхронизиране</string>
+    <string name="settings_volume_keys_delay">Забавяне при превключване с бутоните за звука (мс)</string>
+    <string name="settings_volume_keys_delay_summary">Минимално време в милисекунди след отваряне на карта, преди бутоните за звука да могат отново да превключват картите. В момента: %s мс</string>
+    <string name="settings_volume_keys_delay_invalid">Въведете число от 0 до 10000</string>
+    <string name="card_size_title">Размер на показване на картата</string>
+    <string name="card_size_barcode_width">Ширина на баркода / QR: %d%%</string>
+    <string name="card_size_barcode_height">Височина на баркода / QR: %d%%</string>
+    <string name="card_size_header_width">Ширина на заглавната част на картата: %d%%</string>
+    <string name="card_size_header_height">Височина на заглавната част на картата: %d%%</string>
+    <string name="card_size_reset">Нулиране на размерите</string>
 </resources>

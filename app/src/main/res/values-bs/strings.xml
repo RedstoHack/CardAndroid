@@ -304,4 +304,13 @@
     <string name="copy_value">Kopiraj vrijednost</string>
     <string name="copied_to_clipboard">Kopirano u međuspremnik</string>
     <string name="importCatimaMessage">Odaberite izvoz iz Catima za uvoz. \nKreirajte ga iz menija Uvoz/izvoz druge Catima aplikacije pritiskom na Izvoz.</string>
+    <string name="settings_volume_keys_delay">Kašnjenje promjene dugmadima za jačinu zvuka (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimalno vrijeme u milisekundama nakon otvaranja kartice prije nego što dugmad za jačinu zvuka ponovo mogu mijenjati kartice. Trenutno: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Unesite broj od 0 do 10000</string>
+    <string name="card_size_title">Veličina prikaza kartice</string>
+    <string name="card_size_barcode_width">Širina barkoda / QR koda: %d%%</string>
+    <string name="card_size_barcode_height">Visina barkoda / QR koda: %d%%</string>
+    <string name="card_size_header_width">Širina zaglavlja kartice: %d%%</string>
+    <string name="card_size_header_height">Visina zaglavlja kartice: %d%%</string>
+    <string name="card_size_reset">Poništi veličine</string>
 </resources>

@@ -343,4 +343,13 @@
     <string name="wear_bt_critical_error_channel_name">Wear OS szinkronizálás közbeni kritikus hiba</string>
     <string name="android_blocked_startup">Android blokkolta a Wear OS szolgáltatás indítását</string>
     <string name="view_more">Több megtekintése</string>
+    <string name="settings_volume_keys_delay">Hangerőgombos váltás késleltetése (ms)</string>
+    <string name="settings_volume_keys_delay_summary">A kártya megnyitása után eltelt minimális idő ezredmásodpercben, mielőtt a hangerőgombok újra válthatnak kártyát. Jelenleg: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Adjon meg egy számot 0 és 10000 között</string>
+    <string name="card_size_title">A kártya megjelenítési mérete</string>
+    <string name="card_size_barcode_width">Vonalkód / QR-kód szélessége: %d%%</string>
+    <string name="card_size_barcode_height">Vonalkód / QR-kód magassága: %d%%</string>
+    <string name="card_size_header_width">Kártyafejléc szélessége: %d%%</string>
+    <string name="card_size_header_height">Kártyafejléc magassága: %d%%</string>
+    <string name="card_size_reset">Méretek visszaállítása</string>
 </resources>

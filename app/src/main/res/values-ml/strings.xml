@@ -52,4 +52,13 @@
     <string name="permissionReadCardsLabel">കേറ്റിമ കാർഡ് വായിക്കുക</string>
     <string name="cameraPermissionDeniedTitle">ക്യാമറയ്ക്കായി അനുമതി നേടാനായില്ല</string>
     <string name="exportOptionExplanation">നിങ്ങൾ ഇഷ്ടപ്പെടുന്ന സ്ഥലത്ത് ഡാറ്റ എഴുതപ്പെടും.</string>
+    <string name="settings_volume_keys_delay">വോളിയം ബട്ടണുകൾ ഉപയോഗിച്ച് മാറ്റുന്നതിലെ കാലതാമസം (ms)</string>
+    <string name="settings_volume_keys_delay_summary">കാർഡ് തുറന്നതിന് ശേഷം വോളിയം ബട്ടണുകൾക്ക് വീണ്ടും കാർഡ് മാറ്റാൻ കഴിയുന്നതിന് മുമ്പുള്ള ഏറ്റവും കുറഞ്ഞ സമയം (മില്ലിസെക്കൻഡിൽ). നിലവിൽ: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0 മുതൽ 10000 വരെയുള്ള ഒരു സംഖ്യ നൽകുക</string>
+    <string name="card_size_title">കാർഡ് പ്രദർശന വലുപ്പം</string>
+    <string name="card_size_barcode_width">ബാർകോഡ് / QR വീതി: %d%%</string>
+    <string name="card_size_barcode_height">ബാർകോഡ് / QR ഉയരം: %d%%</string>
+    <string name="card_size_header_width">കാർഡ് ഹെഡർ വീതി: %d%%</string>
+    <string name="card_size_header_height">കാർഡ് ഹെഡർ ഉയരം: %d%%</string>
+    <string name="card_size_reset">വലുപ്പങ്ങൾ പുനഃസജ്ജമാക്കുക</string>
 </resources>

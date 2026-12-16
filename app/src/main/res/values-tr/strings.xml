@@ -347,4 +347,13 @@
     <string name="wear_bt_failed_foreground_notification_title">Wear OS eşzamanlama hizmeti başlatılamadı</string>
     <string name="wear_bt_critical_error_channel_name">Wear OS eşzamanlaması önemli hata</string>
     <string name="android_blocked_startup">Android, Wear OS hizmetinin başlatılmasını engelledi</string>
+    <string name="settings_volume_keys_delay">Ses tuşlarıyla geçiş gecikmesi (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Bir kart açıldıktan sonra ses tuşlarının yeniden kart değiştirebilmesi için geçmesi gereken en kısa süre (milisaniye). Şu an: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0 ile 10000 arasında bir sayı girin</string>
+    <string name="card_size_title">Kart görüntüleme boyutu</string>
+    <string name="card_size_barcode_width">Barkod / QR genişliği: %d%%</string>
+    <string name="card_size_barcode_height">Barkod / QR yüksekliği: %d%%</string>
+    <string name="card_size_header_width">Kart başlığı genişliği: %d%%</string>
+    <string name="card_size_header_height">Kart başlığı yüksekliği: %d%%</string>
+    <string name="card_size_reset">Boyutları sıfırla</string>
 </resources>

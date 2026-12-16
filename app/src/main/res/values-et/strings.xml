@@ -348,4 +348,13 @@
     <string name="settings_wear_sync_device_name"><xliff:g>%1$s</xliff:g> (<xliff:g>%2$s</xliff:g>)</string>
     <string name="android_blocked_startup">Android blokeeris Wear OS-i teenuse käivitamise</string>
     <string name="view_more">Vaata veel</string>
+    <string name="settings_volume_keys_delay">Helitugevusnuppudega vahetamise viivitus (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimaalne aeg millisekundites kaardi avamisest, enne kui helitugevusnupud saavad kaarte uuesti vahetada. Praegu: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Sisesta arv vahemikus 0 kuni 10000</string>
+    <string name="card_size_title">Kaardi kuvamise suurus</string>
+    <string name="card_size_barcode_width">Vöötkoodi / QR-koodi laius: %d%%</string>
+    <string name="card_size_barcode_height">Vöötkoodi / QR-koodi kõrgus: %d%%</string>
+    <string name="card_size_header_width">Kaardi päise laius: %d%%</string>
+    <string name="card_size_header_height">Kaardi päise kõrgus: %d%%</string>
+    <string name="card_size_reset">Lähtesta suurused</string>
 </resources>

@@ -364,4 +364,13 @@
     <string name="wear_bt_critical_error_channel_name">Krytyczny błąd synchronizacji systemu Wear OS</string>
     <string name="android_blocked_startup">System Android zablokował uruchomienie usługi Wear OS</string>
     <string name="view_more">Wyświetl więcej</string>
+    <string name="settings_volume_keys_delay">Opóźnienie przełączania przyciskami głośności (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimalny czas w milisekundach po otwarciu karty, zanim przyciski głośności znów będą mogły przełączyć kartę. Obecnie: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Wpisz liczbę od 0 do 10000</string>
+    <string name="card_size_title">Rozmiar wyświetlania karty</string>
+    <string name="card_size_barcode_width">Szerokość kodu kreskowego / QR: %d%%</string>
+    <string name="card_size_barcode_height">Wysokość kodu kreskowego / QR: %d%%</string>
+    <string name="card_size_header_width">Szerokość nagłówka karty: %d%%</string>
+    <string name="card_size_header_height">Wysokość nagłówka karty: %d%%</string>
+    <string name="card_size_reset">Przywróć rozmiary</string>
 </resources>

@@ -292,4 +292,13 @@
     <string name="settings_wear_sync_blocked_devices">دستگاه‌های Wear OS مسدودشده</string>
     <string name="settings_wear_sync_blocked_devices_summary">مدیریت دستگاه‌های Wear OS مسدودشده</string>
     <string name="settings_wear_sync_no_blocked_devices">هیچ دستگاه مسدودشده‌ای وجود ندارد</string>
+    <string name="settings_volume_keys_delay">تأخیر تعویض با دکمه‌های صدا (میلی‌ثانیه)</string>
+    <string name="settings_volume_keys_delay_summary">حداقل زمان بر حسب میلی‌ثانیه پس از باز شدن یک کارت، پیش از آن‌که دکمه‌های صدا بتوانند دوباره کارت را عوض کنند. اکنون: %s میلی‌ثانیه</string>
+    <string name="settings_volume_keys_delay_invalid">عددی بین 0 تا 10000 وارد کنید</string>
+    <string name="card_size_title">اندازه نمایش کارت</string>
+    <string name="card_size_barcode_width">عرض بارکد / QR: %d%%</string>
+    <string name="card_size_barcode_height">ارتفاع بارکد / QR: %d%%</string>
+    <string name="card_size_header_width">عرض سربرگ کارت: %d%%</string>
+    <string name="card_size_header_height">ارتفاع سربرگ کارت: %d%%</string>
+    <string name="card_size_reset">بازنشانی اندازه‌ها</string>
 </resources>

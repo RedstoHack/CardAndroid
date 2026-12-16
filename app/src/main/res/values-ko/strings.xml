@@ -340,4 +340,13 @@
     <string name="zoomBackImage">후면 사진 확대</string>
     <string name="android_blocked_startup">Android에서 Wear OS 서비스 시작을 차단함</string>
     <string name="view_more">자세히 보기</string>
+    <string name="settings_volume_keys_delay">볼륨 버튼 전환 지연 (ms)</string>
+    <string name="settings_volume_keys_delay_summary">카드를 연 뒤 볼륨 버튼으로 다시 카드를 전환할 수 있을 때까지의 최소 시간(밀리초)입니다. 현재: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0에서 10000 사이의 숫자를 입력하세요</string>
+    <string name="card_size_title">카드 표시 크기</string>
+    <string name="card_size_barcode_width">바코드 / QR 너비: %d%%</string>
+    <string name="card_size_barcode_height">바코드 / QR 높이: %d%%</string>
+    <string name="card_size_header_width">카드 헤더 너비: %d%%</string>
+    <string name="card_size_header_height">카드 헤더 높이: %d%%</string>
+    <string name="card_size_reset">크기 초기화</string>
 </resources>

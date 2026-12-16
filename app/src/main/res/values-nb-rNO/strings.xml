@@ -346,4 +346,13 @@
     <string name="settings_category_title_smartwatch">Støtte for smartklokker</string>
     <string name="wear_bt_failed_foreground_notification_title">Kunne ikke starte synkroniseringstjenesten for Wear OS</string>
     <string name="wear_bt_critical_error_channel_name">Kritisk feil ved Wear OS-synkronisering</string>
+    <string name="settings_volume_keys_delay">Forsinkelse ved bytte med volumknappene (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minste tid i millisekunder etter at et kort er åpnet, før volumknappene igjen kan bytte kort. Nå: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Skriv inn et tall fra 0 til 10000</string>
+    <string name="card_size_title">Visningsstørrelse for kort</string>
+    <string name="card_size_barcode_width">Bredde på strekkode / QR: %d%%</string>
+    <string name="card_size_barcode_height">Høyde på strekkode / QR: %d%%</string>
+    <string name="card_size_header_width">Bredde på kortoverskriften: %d%%</string>
+    <string name="card_size_header_height">Høyde på kortoverskriften: %d%%</string>
+    <string name="card_size_reset">Tilbakestill størrelser</string>
 </resources>

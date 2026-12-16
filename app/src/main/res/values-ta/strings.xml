@@ -302,4 +302,13 @@
     <string name="nfc_blocked_while_viewing_card">NFC இடைநிறுத்தப்பட்டது</string>
     <string name="change_settings">அமைப்புகளை மாற்றவும்</string>
     <string name="nfc_block_system_error">NFC ஐ இடைநிறுத்த முடியவில்லை</string>
+    <string name="settings_volume_keys_delay">ஒலி பொத்தான்களால் மாற்றும் தாமதம் (ms)</string>
+    <string name="settings_volume_keys_delay_summary">அட்டையைத் திறந்த பிறகு ஒலி பொத்தான்கள் மீண்டும் அட்டையை மாற்றுவதற்கு முன் தேவையான குறைந்தபட்ச நேரம் (மில்லிவினாடிகளில்). தற்போது: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0 முதல் 10000 வரையிலான எண்ணை உள்ளிடவும்</string>
+    <string name="card_size_title">அட்டை காட்சி அளவு</string>
+    <string name="card_size_barcode_width">பார்கோடு / QR அகலம்: %d%%</string>
+    <string name="card_size_barcode_height">பார்கோடு / QR உயரம்: %d%%</string>
+    <string name="card_size_header_width">அட்டை தலைப்பின் அகலம்: %d%%</string>
+    <string name="card_size_header_height">அட்டை தலைப்பின் உயரம்: %d%%</string>
+    <string name="card_size_reset">அளவுகளை மீட்டமை</string>
 </resources>

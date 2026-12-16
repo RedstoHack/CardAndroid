@@ -309,4 +309,13 @@
     <string name="copied_to_clipboard">Скапіявана ў буфер абмену</string>
     <string name="nothing_to_copy">Значэнне не знойдзенае</string>
     <string name="barcodeEncoding">Кадыяванне штрых-кодаў</string>
+    <string name="settings_volume_keys_delay">Затрымка пераключэння кнопкамі гучнасці (мс)</string>
+    <string name="settings_volume_keys_delay_summary">Мінімальны час у мілісекундах пасля адкрыцця карты, перш чым кнопкі гучнасці змогуць зноў пераключаць карты. Зараз: %s мс</string>
+    <string name="settings_volume_keys_delay_invalid">Увядзіце лік ад 0 да 10000</string>
+    <string name="card_size_title">Памер адлюстравання карты</string>
+    <string name="card_size_barcode_width">Шырыня штрых-кода / QR: %d%%</string>
+    <string name="card_size_barcode_height">Вышыня штрых-кода / QR: %d%%</string>
+    <string name="card_size_header_width">Шырыня вокладкі карты: %d%%</string>
+    <string name="card_size_header_height">Вышыня вокладкі карты: %d%%</string>
+    <string name="card_size_reset">Скінуць памеры</string>
 </resources>

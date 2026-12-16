@@ -112,6 +112,16 @@
     <string name="settings_use_volume_keys_navigation">Switch cards using volume buttons</string>
     <string name="settings_use_volume_keys_navigation_summary">Use the volume buttons to change which card is displayed</string>
     <string name="settings_key_use_volume_keys_navigation" translatable="false">pref_use_volume_keys_navigation</string>
+    <string name="settings_key_volume_keys_delay" translatable="false">pref_volume_keys_delay</string>
+    <string name="settings_volume_keys_delay">Volume buttons switch delay (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimum time in milliseconds after a card opens before the volume buttons can switch cards again. Currently: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Enter a number from 0 to 10000</string>
+    <string name="card_size_title">Card display size</string>
+    <string name="card_size_barcode_width">Barcode / QR width: %d%%</string>
+    <string name="card_size_barcode_height">Barcode / QR height: %d%%</string>
+    <string name="card_size_header_width">Card header width: %d%%</string>
+    <string name="card_size_header_height">Card header height: %d%%</string>
+    <string name="card_size_reset">Reset sizes</string>
     <string name="sharedpreference_active_tab" translatable="false">sharedpreference_active_tab</string>
     <string name="sharedpreference_sort" translatable="false">sharedpreference_sort</string>
     <string name="sharedpreference_sort_order" translatable="false">sharedpreference_sort_order</string>

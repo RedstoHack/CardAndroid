@@ -69,4 +69,13 @@
     <string name="storageReadPermissionRequired">এই কাজটির জন্য ফোনের স্টোরেজ দেখার অনুমতি লাগবে…</string>
     <string name="exportFailedTitle">রপ্তানি ব্যর্থ</string>
     <string name="app_name">ক্যাটিমা</string>
+    <string name="settings_volume_keys_delay">ভলিউম বোতামে কার্ড পরিবর্তনের বিলম্ব (ms)</string>
+    <string name="settings_volume_keys_delay_summary">কার্ড খোলার পর ভলিউম বোতাম আবার কার্ড পরিবর্তন করতে পারার আগে ন্যূনতম সময় (মিলিসেকেন্ডে)। বর্তমানে: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0 থেকে 10000 এর মধ্যে একটি সংখ্যা লিখুন</string>
+    <string name="card_size_title">কার্ড প্রদর্শনের আকার</string>
+    <string name="card_size_barcode_width">বারকোড / QR এর প্রস্থ: %d%%</string>
+    <string name="card_size_barcode_height">বারকোড / QR এর উচ্চতা: %d%%</string>
+    <string name="card_size_header_width">কার্ড হেডারের প্রস্থ: %d%%</string>
+    <string name="card_size_header_height">কার্ড হেডারের উচ্চতা: %d%%</string>
+    <string name="card_size_reset">আকার রিসেট করুন</string>
 </resources>

@@ -281,4 +281,13 @@
     <string name="settings_automatic_column_count">Automatiškai</string>
     <string name="settings_disable_nfc_while_viewing_card">NFC pauzė</string>
     <string name="settings_disable_nfc_while_viewing_card_summary">Pristabdo NFC, kad peržiūrint kortelę nebūtų suaktyvinti NFC mokėjimai</string>
+    <string name="settings_volume_keys_delay">Perjungimo garsumo mygtukais delsa (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Mažiausias laikas milisekundėmis po kortelės atidarymo, kol garsumo mygtukai vėl galės perjungti korteles. Dabar: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Įveskite skaičių nuo 0 iki 10000</string>
+    <string name="card_size_title">Kortelės rodymo dydis</string>
+    <string name="card_size_barcode_width">Brūkšninio kodo / QR plotis: %d%%</string>
+    <string name="card_size_barcode_height">Brūkšninio kodo / QR aukštis: %d%%</string>
+    <string name="card_size_header_width">Kortelės antraštės plotis: %d%%</string>
+    <string name="card_size_header_height">Kortelės antraštės aukštis: %d%%</string>
+    <string name="card_size_reset">Atkurti dydžius</string>
 </resources>

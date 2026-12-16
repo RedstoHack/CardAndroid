@@ -278,6 +278,15 @@
     <string name="useBackImage">Использовать заднюю сторону</string>
     <string name="settings_use_volume_keys_navigation_summary">Использовать кнопки регулировки громкости для смены отображаемой карты</string>
     <string name="settings_use_volume_keys_navigation">Переключать карты кнопками громкости</string>
+    <string name="settings_volume_keys_delay">Задержка переключения кнопками громкости (мс)</string>
+    <string name="settings_volume_keys_delay_summary">Минимальное время в миллисекундах после открытия карты, прежде чем кнопки громкости снова смогут переключать карты. Сейчас: %s мс</string>
+    <string name="settings_volume_keys_delay_invalid">Введите число от 0 до 10000</string>
+    <string name="card_size_title">Размер отображения карты</string>
+    <string name="card_size_barcode_width">Ширина штрихкода / QR: %d%%</string>
+    <string name="card_size_barcode_height">Высота штрихкода / QR: %d%%</string>
+    <string name="card_size_header_width">Ширина обложки карты: %d%%</string>
+    <string name="card_size_header_height">Высота обложки карты: %d%%</string>
+    <string name="card_size_reset">Сбросить размеры</string>
     <string name="settings_column_count_portrait">Столбцы в портретном режиме</string>
     <string name="settings_column_count_3">3</string>
     <string name="settings_column_count_7">7</string>

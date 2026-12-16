@@ -340,4 +340,13 @@
     <string name="settings_category_title_smartwatch">Podrška za pametni sat</string>
     <string name="wear_bt_failed_foreground_notification_title">Greška pri pokretanju Wear OS servisa sinhronizacije</string>
     <string name="wear_bt_critical_error_channel_name">Wear OS sinhronizacija - kritična greška</string>
+    <string name="settings_volume_keys_delay">Kašnjenje promene tasterima za jačinu zvuka (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimalno vreme u milisekundama nakon otvaranja kartice pre nego što tasteri za jačinu zvuka ponovo mogu da menjaju kartice. Trenutno: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Unesite broj od 0 do 10000</string>
+    <string name="card_size_title">Veličina prikaza kartice</string>
+    <string name="card_size_barcode_width">Širina bar-koda / QR: %d%%</string>
+    <string name="card_size_barcode_height">Visina bar-koda / QR: %d%%</string>
+    <string name="card_size_header_width">Širina zaglavlja kartice: %d%%</string>
+    <string name="card_size_header_height">Visina zaglavlja kartice: %d%%</string>
+    <string name="card_size_reset">Vrati veličine</string>
 </resources>

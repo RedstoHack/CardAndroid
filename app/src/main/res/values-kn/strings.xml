@@ -72,4 +72,13 @@
     <string name="importExportHelp">ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡುವುದರಿಂದ ಅದನ್ನು ಮತ್ತೊಂದು ಸಾಧನಕ್ಕೆ ಸಾಗಿಸಲು ಅನುಮತಿಸುತ್ತದೆ.</string>
     <string name="importSuccessfulTitle">ಬೇರೆಡೆಯಿಂದ ತಂದಿರುವ</string>
     <string name="importFailedTitle">ತೆಗೆದುಕೊಂಡು ಬರಲು ವಿಫಲ</string>
+    <string name="settings_volume_keys_delay">ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳಿಂದ ಬದಲಾಯಿಸುವ ವಿಳಂಬ (ms)</string>
+    <string name="settings_volume_keys_delay_summary">ಕಾರ್ಡ್ ತೆರೆದ ನಂತರ ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳು ಮತ್ತೆ ಕಾರ್ಡ್ ಬದಲಾಯಿಸುವ ಮೊದಲು ಕನಿಷ್ಠ ಸಮಯ (ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳಲ್ಲಿ). ಪ್ರಸ್ತುತ: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">0 ರಿಂದ 10000 ರ ನಡುವಿನ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="card_size_title">ಕಾರ್ಡ್ ಪ್ರದರ್ಶನ ಗಾತ್ರ</string>
+    <string name="card_size_barcode_width">ಬಾರ್‌ಕೋಡ್ / QR ಅಗಲ: %d%%</string>
+    <string name="card_size_barcode_height">ಬಾರ್‌ಕೋಡ್ / QR ಎತ್ತರ: %d%%</string>
+    <string name="card_size_header_width">ಕಾರ್ಡ್ ಹೆಡರ್ ಅಗಲ: %d%%</string>
+    <string name="card_size_header_height">ಕಾರ್ಡ್ ಹೆಡರ್ ಎತ್ತರ: %d%%</string>
+    <string name="card_size_reset">ಗಾತ್ರಗಳನ್ನು ಮರುಹೊಂದಿಸಿ</string>
 </resources>

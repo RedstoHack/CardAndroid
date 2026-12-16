@@ -45,4 +45,13 @@
     <string name="thumbnailDescription">Miniatura</string>
     <string name="settings">Configuración</string>
     <string name="settings_theme">Estilu</string>
+    <string name="settings_volume_keys_delay">Retrasu del cambéu con botones de volume (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Tiempu mínimu en milisegundos dempués d\'abrir una tarxeta enantes de que los botones de volume puedan volver cambiar de tarxeta. Anguaño: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Introduz un númberu de 0 a 10000</string>
+    <string name="card_size_title">Tamañu de la tarxeta</string>
+    <string name="card_size_barcode_width">Anchor del códigu de barres / QR: %d%%</string>
+    <string name="card_size_barcode_height">Altor del códigu de barres / QR: %d%%</string>
+    <string name="card_size_header_width">Anchor de la testera de la tarxeta: %d%%</string>
+    <string name="card_size_header_height">Altor de la testera de la tarxeta: %d%%</string>
+    <string name="card_size_reset">Reaniciar tamaños</string>
 </resources>

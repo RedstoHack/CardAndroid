@@ -8,4 +8,13 @@
         <item quantity="one"><xliff:g>%d</xliff:g> geselekteer</item>
         <item quantity="other"><xliff:g>%d</xliff:g> geselekteer</item>
     </plurals>
+    <string name="settings_volume_keys_delay">Vertraging vir volumeknoppies (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimum tyd in millisekondes nadat \'n kaart oopgemaak is voordat die volumeknoppies weer kaarte kan wissel. Tans: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Voer \'n getal van 0 tot 10000 in</string>
+    <string name="card_size_title">Kaartvertoongrootte</string>
+    <string name="card_size_barcode_width">Strepieskode / QR-breedte: %d%%</string>
+    <string name="card_size_barcode_height">Strepieskode / QR-hoogte: %d%%</string>
+    <string name="card_size_header_width">Kaartkop-breedte: %d%%</string>
+    <string name="card_size_header_height">Kaartkop-hoogte: %d%%</string>
+    <string name="card_size_reset">Stel groottes terug</string>
 </resources>

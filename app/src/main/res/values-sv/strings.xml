@@ -348,4 +348,13 @@
     <string name="wear_bt_failed_foreground_notification_title">Kunde inte starta synkroniseringstjänsten för Wear OS</string>
     <string name="android_blocked_startup">Android blockerade starten av Wear OS-tjänsten</string>
     <string name="view_more">Visa mer</string>
+    <string name="settings_volume_keys_delay">Fördröjning vid byte med volymknapparna (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Kortaste tid i millisekunder efter att ett kort öppnats innan volymknapparna kan byta kort igen. Nu: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Ange ett tal från 0 till 10000</string>
+    <string name="card_size_title">Kortets visningsstorlek</string>
+    <string name="card_size_barcode_width">Streckkodens / QR-kodens bredd: %d%%</string>
+    <string name="card_size_barcode_height">Streckkodens / QR-kodens höjd: %d%%</string>
+    <string name="card_size_header_width">Kortrubrikens bredd: %d%%</string>
+    <string name="card_size_header_height">Kortrubrikens höjd: %d%%</string>
+    <string name="card_size_reset">Återställ storlekar</string>
 </resources>

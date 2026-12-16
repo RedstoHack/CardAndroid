@@ -348,4 +348,13 @@
     <string name="settings_wear_sync">Synchronisiere mit Wear OS</string>
     <string name="android_blocked_startup">Der Start des Wear OS-Dienstes wurde von Android blockiert</string>
     <string name="view_more">Mehr anzeigen</string>
+    <string name="settings_volume_keys_delay">Verzögerung beim Wechsel mit Lautstärketasten (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Mindestzeit in Millisekunden nach dem Öffnen einer Karte, bevor die Lautstärketasten wieder Karten wechseln können. Aktuell: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Gib eine Zahl von 0 bis 10000 ein</string>
+    <string name="card_size_title">Anzeigegröße der Karte</string>
+    <string name="card_size_barcode_width">Breite des Barcodes / QR-Codes: %d%%</string>
+    <string name="card_size_barcode_height">Höhe des Barcodes / QR-Codes: %d%%</string>
+    <string name="card_size_header_width">Breite des Kartenkopfs: %d%%</string>
+    <string name="card_size_header_height">Höhe des Kartenkopfs: %d%%</string>
+    <string name="card_size_reset">Größen zurücksetzen</string>
 </resources>

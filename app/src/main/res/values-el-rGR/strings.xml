@@ -348,4 +348,13 @@
     <string name="wear_bt_critical_error_channel_name">Σοβαρό σφάλμα συγχρονισμού Wear OS</string>
     <string name="android_blocked_startup">Το Android απέκλεισε την εκκίνηση της υπηρεσίας Wear OS</string>
     <string name="view_more">Εμφάνιση περισσότερων</string>
+    <string name="settings_volume_keys_delay">Καθυστέρηση εναλλαγής με τα κουμπιά έντασης (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Ελάχιστος χρόνος σε χιλιοστά του δευτερολέπτου μετά το άνοιγμα μιας κάρτας, πριν τα κουμπιά έντασης μπορέσουν να αλλάξουν ξανά κάρτα. Τώρα: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Εισάγετε έναν αριθμό από 0 έως 10000</string>
+    <string name="card_size_title">Μέγεθος εμφάνισης κάρτας</string>
+    <string name="card_size_barcode_width">Πλάτος γραμμωτού κώδικα / QR: %d%%</string>
+    <string name="card_size_barcode_height">Ύψος γραμμωτού κώδικα / QR: %d%%</string>
+    <string name="card_size_header_width">Πλάτος κεφαλίδας κάρτας: %d%%</string>
+    <string name="card_size_header_height">Ύψος κεφαλίδας κάρτας: %d%%</string>
+    <string name="card_size_reset">Επαναφορά μεγεθών</string>
 </resources>

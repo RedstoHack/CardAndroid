@@ -340,4 +340,13 @@
     <string name="wear_bt_critical_error_channel_name">Wear OS 同步严重错误</string>
     <string name="android_blocked_startup">Android 阻止了启动 Wear OS 服务</string>
     <string name="view_more">查看更多</string>
+    <string name="settings_volume_keys_delay">音量键切换延迟（毫秒）</string>
+    <string name="settings_volume_keys_delay_summary">打开卡片后，音量键可再次切换卡片之前的最短时间（毫秒）。当前：%s 毫秒</string>
+    <string name="settings_volume_keys_delay_invalid">请输入 0 到 10000 之间的数字</string>
+    <string name="card_size_title">卡片显示大小</string>
+    <string name="card_size_barcode_width">条形码 / 二维码宽度：%d%%</string>
+    <string name="card_size_barcode_height">条形码 / 二维码高度：%d%%</string>
+    <string name="card_size_header_width">卡片标题栏宽度：%d%%</string>
+    <string name="card_size_header_height">卡片标题栏高度：%d%%</string>
+    <string name="card_size_reset">重置大小</string>
 </resources>

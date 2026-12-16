@@ -27,4 +27,13 @@
     <string name="noCardsMessage">Mag-add ng card muna</string>
     <string name="noCardExistsError">Hindi mahanap ang card</string>
     <string name="exportName">I-export</string>
+    <string name="settings_volume_keys_delay">Delay ng paglipat gamit ang volume buttons (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Pinakamababang oras sa millisecond pagkabukas ng card bago muling makapagpalit ng card ang volume buttons. Ngayon: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Maglagay ng numero mula 0 hanggang 10000</string>
+    <string name="card_size_title">Laki ng display ng card</string>
+    <string name="card_size_barcode_width">Lapad ng barcode / QR: %d%%</string>
+    <string name="card_size_barcode_height">Taas ng barcode / QR: %d%%</string>
+    <string name="card_size_header_width">Lapad ng header ng card: %d%%</string>
+    <string name="card_size_header_height">Taas ng header ng card: %d%%</string>
+    <string name="card_size_reset">I-reset ang mga laki</string>
 </resources>

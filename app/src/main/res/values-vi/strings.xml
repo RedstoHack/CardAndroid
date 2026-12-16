@@ -348,4 +348,13 @@
     <string name="wear_bt_critical_error_channel_name">Lỗi nghiêm trọng đồng bộ Wear OS</string>
     <string name="android_blocked_startup">Android chặn khởi động dịch vụ Wear OS</string>
     <string name="view_more">Xem thêm</string>
+    <string name="settings_volume_keys_delay">Độ trễ khi chuyển thẻ bằng nút âm lượng (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Thời gian tối thiểu tính bằng mili giây sau khi mở một thẻ trước khi các nút âm lượng có thể chuyển thẻ lần nữa. Hiện tại: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Nhập một số từ 0 đến 10000</string>
+    <string name="card_size_title">Kích thước hiển thị thẻ</string>
+    <string name="card_size_barcode_width">Chiều rộng mã vạch / QR: %d%%</string>
+    <string name="card_size_barcode_height">Chiều cao mã vạch / QR: %d%%</string>
+    <string name="card_size_header_width">Chiều rộng tiêu đề thẻ: %d%%</string>
+    <string name="card_size_header_height">Chiều cao tiêu đề thẻ: %d%%</string>
+    <string name="card_size_reset">Đặt lại kích thước</string>
 </resources>

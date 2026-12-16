@@ -347,4 +347,13 @@
     <string name="wear_bt_failed_foreground_notification_title">Kunne ikke starte Wear OS-synkroniseringstjenesten</string>
     <string name="wear_bt_critical_error_channel_name">Kritisk fejl ved synkronisering i Wear OS</string>
     <string name="android_blocked_startup">Android blokerede opstarten af Wear OS-tjenesten</string>
+    <string name="settings_volume_keys_delay">Forsinkelse ved skift med lydstyrkeknapper (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Mindste tid i millisekunder efter et kort er åbnet, før lydstyrkeknapperne igen kan skifte kort. Nu: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Indtast et tal fra 0 til 10000</string>
+    <string name="card_size_title">Kortets visningsstørrelse</string>
+    <string name="card_size_barcode_width">Stregkodens / QR-kodens bredde: %d%%</string>
+    <string name="card_size_barcode_height">Stregkodens / QR-kodens højde: %d%%</string>
+    <string name="card_size_header_width">Kortoverskriftens bredde: %d%%</string>
+    <string name="card_size_header_height">Kortoverskriftens højde: %d%%</string>
+    <string name="card_size_reset">Nulstil størrelser</string>
 </resources>

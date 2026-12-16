@@ -60,4 +60,13 @@
     <string name="groupsList">Grops : <xliff:g>%s</xliff:g></string>
     <string name="settings_locale">Lenga</string>
     <string name="noGiftCardsGroup">Creatz de cartas puèi ligatz-las al grop aicí.</string>
+    <string name="settings_volume_keys_delay">Relambi del cambiament amb los botons de volum (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Temps minimal en mil·lisegondas aprèp la dobertura d\'una carta abans que los botons de volum pòscan tornar cambiar de carta. Actualament: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Picatz un nombre de 0 a 10000</string>
+    <string name="card_size_title">Talha d\'afichatge de la carta</string>
+    <string name="card_size_barcode_width">Largor del còdi de barras / QR: %d%%</string>
+    <string name="card_size_barcode_height">Nautor del còdi de barras / QR: %d%%</string>
+    <string name="card_size_header_width">Largor de l\'en-tèsta de la carta: %d%%</string>
+    <string name="card_size_header_height">Nautor de l\'en-tèsta de la carta: %d%%</string>
+    <string name="card_size_reset">Reïnicializar las talhas</string>
 </resources>

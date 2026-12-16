@@ -358,4 +358,13 @@
     <string name="wear_bt_critical_error_channel_name">Kritická chyba synchronizace s Wear OS</string>
     <string name="android_blocked_startup">Systém Android zablokoval spuštění služby Wear OS</string>
     <string name="view_more">Zobrazit více</string>
+    <string name="settings_volume_keys_delay">Zpoždění přepínání tlačítky hlasitosti (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimální doba v milisekundách po otevření karty, než budou moci tlačítka hlasitosti znovu přepnout kartu. Aktuálně: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Zadejte číslo od 0 do 10000</string>
+    <string name="card_size_title">Velikost zobrazení karty</string>
+    <string name="card_size_barcode_width">Šířka čárového kódu / QR: %d%%</string>
+    <string name="card_size_barcode_height">Výška čárového kódu / QR: %d%%</string>
+    <string name="card_size_header_width">Šířka záhlaví karty: %d%%</string>
+    <string name="card_size_header_height">Výška záhlaví karty: %d%%</string>
+    <string name="card_size_reset">Obnovit velikosti</string>
 </resources>

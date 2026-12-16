@@ -356,4 +356,13 @@
     <string name="wear_bt_pairing_mismatch_title">Nova solicitação de autorização de <xliff:g>%1$s</xliff:g></string>
     <string name="android_blocked_startup">O Android bloqueou a inicialização do serviço Wear OS</string>
     <string name="view_more">Mostrar mais</string>
+    <string name="settings_volume_keys_delay">Atraso na troca com os botões de volume (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Tempo mínimo em milissegundos após abrir um cartão antes que os botões de volume possam trocar de cartão novamente. Atual: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Digite um número de 0 a 10000</string>
+    <string name="card_size_title">Tamanho de exibição do cartão</string>
+    <string name="card_size_barcode_width">Largura do código de barras / QR: %d%%</string>
+    <string name="card_size_barcode_height">Altura do código de barras / QR: %d%%</string>
+    <string name="card_size_header_width">Largura do cabeçalho do cartão: %d%%</string>
+    <string name="card_size_header_height">Altura do cabeçalho do cartão: %d%%</string>
+    <string name="card_size_reset">Redefinir tamanhos</string>
 </resources>

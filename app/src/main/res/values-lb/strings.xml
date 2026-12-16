@@ -75,4 +75,13 @@
         <item quantity="one"><xliff:g>%d</xliff:g> Kaart</item>
         <item quantity="other"><xliff:g>%d</xliff:g> Netzwerkkarten</item>
     </plurals>
+    <string name="settings_volume_keys_delay">Verzögerung beim Wiessele mat de Volumeknäppercher (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Mindestzäit a Millisekonnen nom Opmaache vun enger Kaart, ier d\'Volumeknäppercher erëm d\'Kaart wiesselen kënnen. Elo: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Gitt eng Zuel vun 0 bis 10000 an</string>
+    <string name="card_size_title">Gréisst vun der Kaartendarstellung</string>
+    <string name="card_size_barcode_width">Breet vum Barcode / QR: %d%%</string>
+    <string name="card_size_barcode_height">Héicht vum Barcode / QR: %d%%</string>
+    <string name="card_size_header_width">Breet vum Kaartekapp: %d%%</string>
+    <string name="card_size_header_height">Héicht vum Kaartekapp: %d%%</string>
+    <string name="card_size_reset">Gréissten zrécksetzen</string>
 </resources>

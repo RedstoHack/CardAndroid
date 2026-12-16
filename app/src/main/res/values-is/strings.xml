@@ -103,4 +103,13 @@
     <string name="welcome">Velkomin að Catima</string>
     <string name="importCards">Flytja inn kort</string>
     <string name="app_name">Catima</string>
+    <string name="settings_volume_keys_delay">Töf við skiptingu með hljóðstyrkstökkum (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Lágmarkstími í millisekúndum eftir að spjald er opnað áður en hljóðstyrkstakkar geta skipt um spjald aftur. Núna: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Sláðu inn tölu frá 0 til 10000</string>
+    <string name="card_size_title">Birtingarstærð spjalds</string>
+    <string name="card_size_barcode_width">Breidd strikamerkis / QR: %d%%</string>
+    <string name="card_size_barcode_height">Hæð strikamerkis / QR: %d%%</string>
+    <string name="card_size_header_width">Breidd spjaldshauss: %d%%</string>
+    <string name="card_size_header_height">Hæð spjaldshauss: %d%%</string>
+    <string name="card_size_reset">Endurstilla stærðir</string>
 </resources>

@@ -308,4 +308,13 @@
     <string name="settings_disable_nfc_while_viewing_card_summary">Pozastaví NFC pre zabránenie spustenia NFC platieb pri zobrazovaní karty</string>
     <string name="nfc_blocked_while_viewing_card">NFC je pozastavené</string>
     <string name="change_settings">Zmenit nastavenie</string>
+    <string name="settings_volume_keys_delay">Oneskorenie prepínania tlačidlami hlasitosti (ms)</string>
+    <string name="settings_volume_keys_delay_summary">Minimálny čas v milisekundách po otvorení karty, kým budú tlačidlá hlasitosti môcť opäť prepnúť kartu. Teraz: %s ms</string>
+    <string name="settings_volume_keys_delay_invalid">Zadajte číslo od 0 do 10000</string>
+    <string name="card_size_title">Veľkosť zobrazenia karty</string>
+    <string name="card_size_barcode_width">Šírka čiarového kódu / QR: %d%%</string>
+    <string name="card_size_barcode_height">Výška čiarového kódu / QR: %d%%</string>
+    <string name="card_size_header_width">Šírka hlavičky karty: %d%%</string>
+    <string name="card_size_header_height">Výška hlavičky karty: %d%%</string>
+    <string name="card_size_reset">Obnoviť veľkosti</string>
 </resources>
