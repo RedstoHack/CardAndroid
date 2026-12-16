@@ -27,6 +27,7 @@ import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.widget.ImageButton;
+import android.widget.LinearLayout;
 import android.widget.ImageView;
 import android.widget.SeekBar;
 import android.widget.TextView;
@@ -657,10 +658,15 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
     }
 
     /**
-     * Applies the per-card sizes (percent) chosen in the card editor to the header (cover)
-     * and to the barcode/QR card, and shows/hides the bottom panel.
-     * 100% everywhere restores the original layout. Widths above 100% stretch the view
-     * over the side buttons, up to the screen edges.
+     * Applies the per-card display settings chosen in the card editor:
+     * sizes and vertical positions of the header (cover) and of the barcode/QR card,
+     * and whether the bottom panel is shown.
+     *
+     * With the default settings nothing is changed and the original layout is used.
+     * As soon as any size is customised, both the header and the barcode card get explicit
+     * pixel sizes that are computed ONLY from the (stable) size of the content container, never
+     * from each other. That way changing the header size can never resize the barcode/QR and the
+     * other way round; the vertical position sliders just move the finished views.
      */
     private void applyCardSizes() {
         final int[] sizes = CardSizePrefs.load(this, loyaltyCardId);
@@ -672,39 +678,35 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
         containerLp.bottomMargin = showBottomBar ? Math.round(100 * density) : 0;
         binding.container.setLayoutParams(containerLp);
 
-        // Barcode / QR / images card
-        final ConstraintLayout.LayoutParams mainLp = (ConstraintLayout.LayoutParams) binding.mainCardView.getLayoutParams();
-        boolean customMain = !cardNavigator.isEmpty()
-                && (sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] != CardSizePrefs.DEFAULT
+        final boolean headerVisible = binding.iconContainer.getVisibility() == View.VISIBLE;
+        final boolean customHeader = headerVisible
+                && (sizes[CardSizePrefs.INDEX_HEADER_WIDTH] != CardSizePrefs.DEFAULT
+                || sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] != CardSizePrefs.DEFAULT);
+        final boolean customMain = !cardNavigator.isEmpty()
+                && (customHeader
+                || sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] != CardSizePrefs.DEFAULT
                 || sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] != CardSizePrefs.DEFAULT);
-        if (!customMain) {
-            mainLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
-            mainLp.height = ViewGroup.LayoutParams.MATCH_PARENT;
-            binding.mainCardView.setLayoutParams(mainLp);
-            binding.cardHolder.setTranslationZ(0f);
-        } else {
-            // Draw the card above the side buttons so it can overlap them when widened
-            binding.cardHolder.setTranslationZ(10 * density);
-            runWhenLaidOut(binding.cardHolder, () -> {
-                int margins = mainLp.leftMargin + mainLp.rightMargin;
-                int availableWidth = binding.cardHolder.getWidth() - margins;
-                int availableHeight = binding.cardHolder.getHeight() - mainLp.topMargin - mainLp.bottomMargin;
-                int maxWidth = binding.getRoot().getWidth() - margins;
-                if (availableWidth <= 0 || availableHeight <= 0) {
-                    return;
-                }
-                mainLp.width = Math.max(1, Math.min(maxWidth, availableWidth * sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] / 100));
-                int maxHeight = binding.getRoot().getHeight() - mainLp.topMargin - mainLp.bottomMargin;
-                mainLp.height = Math.max(1, Math.min(maxHeight, availableHeight * sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100));
-                binding.mainCardView.setLayoutParams(mainLp);
-                if (!isFullscreen) {
-                    // The barcode bitmap depends on the final view size
-                    renderCurrentMainImage(true);
-                }
-            });
-        }
 
-        // Vertical position of the barcode card and the header (50 = original place)
+        final LinearLayout.LayoutParams iconContainerLp = (LinearLayout.LayoutParams) binding.iconContainer.getLayoutParams();
+        final LinearLayout.LayoutParams iconConstraintLp = (LinearLayout.LayoutParams) binding.iconConstraint.getLayoutParams();
+        final ConstraintLayout.LayoutParams headerLp = (ConstraintLayout.LayoutParams) binding.iconHolder.getLayoutParams();
+        final ConstraintLayout.LayoutParams mainLp = (ConstraintLayout.LayoutParams) binding.mainCardView.getLayoutParams();
+
+        // 1. Always start from the original layout
+        iconContainerLp.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+        binding.iconContainer.setLayoutParams(iconContainerLp);
+        iconConstraintLp.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+        binding.iconConstraint.setLayoutParams(iconConstraintLp);
+        headerLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
+        headerLp.height = 0;
+        headerLp.dimensionRatio = "85.6:53.98";
+        binding.iconHolder.setLayoutParams(headerLp);
+        mainLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
+        mainLp.height = ViewGroup.LayoutParams.MATCH_PARENT;
+        binding.mainCardView.setLayoutParams(mainLp);
+        binding.cardHolder.setTranslationZ(customMain ? 10 * density : 0f);
+
+        // 2. Vertical positions (50 = original place): the views are only moved, never resized
         final float halfScreen = getResources().getDisplayMetrics().heightPixels / 2f;
         final float barcodeShift = (sizes[CardSizePrefs.INDEX_BARCODE_OFFSET] - 50) / 50f * halfScreen;
         final float headerShift = (sizes[CardSizePrefs.INDEX_HEADER_OFFSET] - 50) / 50f * halfScreen;
@@ -714,29 +716,64 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
         binding.cardRow.setTranslationZ(barcodeShift != 0f ? 5 * density : 0f);
         binding.iconContainer.setTranslationZ(headerShift != 0f ? 20 * density : 0f);
 
-        // Header (cover) above the barcode
-        final ConstraintLayout.LayoutParams headerLp = (ConstraintLayout.LayoutParams) binding.iconHolder.getLayoutParams();
-        if (sizes[CardSizePrefs.INDEX_HEADER_WIDTH] == CardSizePrefs.DEFAULT
-                && sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] == CardSizePrefs.DEFAULT) {
-            headerLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
-            headerLp.height = 0;
-            headerLp.dimensionRatio = "85.6:53.98";
-            binding.iconHolder.setLayoutParams(headerLp);
-        } else {
-            final View headerParent = (View) binding.iconHolder.getParent();
-            runWhenLaidOut(headerParent, () -> {
-                int margins = headerLp.leftMargin + headerLp.rightMargin;
-                int availableWidth = headerParent.getWidth() - margins;
-                int maxWidth = binding.getRoot().getWidth() - margins;
-                if (availableWidth <= 0) {
-                    return;
-                }
-                headerLp.dimensionRatio = null;
-                headerLp.width = Math.max(1, Math.min(maxWidth, availableWidth * sizes[CardSizePrefs.INDEX_HEADER_WIDTH] / 100));
-                headerLp.height = Math.max(1, Math.round(availableWidth * (53.98f / 85.6f) * sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] / 100f));
-                binding.iconHolder.setLayoutParams(headerLp);
-            });
+        // Moved/enlarged views may reach over the toolbar: keep the toolbar on top of them
+        binding.appBar.setTranslationZ(CardSizePrefs.isDefault(sizes) ? 0f : 2 * density);
+
+        if (!customHeader && !customMain) {
+            return;
         }
+
+        // 3. Explicit sizes, computed from the container size only
+        runWhenLaidOut(binding.container, () -> {
+            final int containerWidth = binding.container.getWidth();
+            final int containerHeight = binding.container.getHeight();
+            if (containerWidth <= 0 || containerHeight <= 0) {
+                return;
+            }
+            final int rootWidth = binding.getRoot().getWidth();
+            final int rootHeight = binding.getRoot().getHeight();
+            // Both the spaces next to the header and the side buttons next to the card are 50dp wide
+            final int sidePx = Math.round(50 * density);
+
+            final int headerMargins = headerLp.leftMargin + headerLp.rightMargin;
+            final int headerAvailableWidth = containerWidth - 2 * sidePx - headerMargins;
+            final int defaultHeaderHeight = Math.round(headerAvailableWidth * (53.98f / 85.6f));
+            final int defaultHeaderBlockHeight = defaultHeaderHeight + headerLp.topMargin + headerLp.bottomMargin;
+            final int topBlock = headerVisible ? defaultHeaderBlockHeight + iconContainerLp.bottomMargin : 0;
+
+            if (customHeader && headerAvailableWidth > 0) {
+                // Keep the space reserved for the header fixed, so the barcode card never moves
+                // when the header is resized; the header is centred in that space.
+                iconContainerLp.height = defaultHeaderBlockHeight;
+                binding.iconContainer.setLayoutParams(iconContainerLp);
+                iconConstraintLp.height = ViewGroup.LayoutParams.MATCH_PARENT;
+                binding.iconConstraint.setLayoutParams(iconConstraintLp);
+
+                headerLp.dimensionRatio = null;
+                headerLp.width = Math.max(1, Math.min(rootWidth - headerMargins,
+                        headerAvailableWidth * sizes[CardSizePrefs.INDEX_HEADER_WIDTH] / 100));
+                headerLp.height = Math.max(1, Math.round(defaultHeaderHeight * sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] / 100f));
+                binding.iconHolder.setLayoutParams(headerLp);
+            }
+
+            if (customMain) {
+                final int mainMarginsX = mainLp.leftMargin + mainLp.rightMargin;
+                final int mainMarginsY = mainLp.topMargin + mainLp.bottomMargin;
+                final int availableWidth = containerWidth - 2 * sidePx - mainMarginsX;
+                final int availableHeight = containerHeight - topBlock - mainMarginsY;
+                if (availableWidth > 0 && availableHeight > 0) {
+                    mainLp.width = Math.max(1, Math.min(rootWidth - mainMarginsX,
+                            availableWidth * sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] / 100));
+                    mainLp.height = Math.max(1, Math.min(rootHeight - mainMarginsY,
+                            availableHeight * sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100));
+                    binding.mainCardView.setLayoutParams(mainLp);
+                    if (!isFullscreen) {
+                        // The barcode bitmap depends on the final view size
+                        renderCurrentMainImage(true);
+                    }
+                }
+            }
+        });
     }
 
     private void runWhenLaidOut(final View view, final Runnable action) {
