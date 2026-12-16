@@ -1485,32 +1485,38 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
                 binding.cardSizeBarcodeWidthSeek,
                 binding.cardSizeBarcodeHeightSeek,
                 binding.cardSizeHeaderWidthSeek,
-                binding.cardSizeHeaderHeightSeek
+                binding.cardSizeHeaderHeightSeek,
+                binding.cardSizeBarcodeOffsetSeek,
+                binding.cardSizeHeaderOffsetSeek
         };
         final TextView[] labels = {
                 binding.cardSizeBarcodeWidthLabel,
                 binding.cardSizeBarcodeHeightLabel,
                 binding.cardSizeHeaderWidthLabel,
-                binding.cardSizeHeaderHeightLabel
+                binding.cardSizeHeaderHeightLabel,
+                binding.cardSizeBarcodeOffsetLabel,
+                binding.cardSizeHeaderOffsetLabel
         };
         final int[] labelRes = {
                 R.string.card_size_barcode_width,
                 R.string.card_size_barcode_height,
                 R.string.card_size_header_width,
-                R.string.card_size_header_height
+                R.string.card_size_header_height,
+                R.string.card_size_barcode_offset,
+                R.string.card_size_header_offset
         };
 
         for (int i = 0; i < CardSizePrefs.COUNT; i++) {
             final int index = i;
-            seeks[i].setMax(CardSizePrefs.maxFor(i) - CardSizePrefs.MIN);
-            seeks[i].setProgress(viewModel.getCardSizes()[i] - CardSizePrefs.MIN);
-            labels[i].setText(getString(labelRes[i], viewModel.getCardSizes()[i]));
+            seeks[i].setMax(CardSizePrefs.maxFor(i) - CardSizePrefs.minFor(i));
+            seeks[i].setProgress(viewModel.getCardSizes()[i] - CardSizePrefs.minFor(i));
+            labels[i].setText(getString(labelRes[i], CardSizePrefs.toDisplay(i, viewModel.getCardSizes()[i])));
             seeks[i].setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
                 @Override
                 public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-                    int value = CardSizePrefs.MIN + progress;
+                    int value = CardSizePrefs.minFor(index) + progress;
                     viewModel.getCardSizes()[index] = value;
-                    labels[index].setText(getString(labelRes[index], value));
+                    labels[index].setText(getString(labelRes[index], CardSizePrefs.toDisplay(index, value)));
                     if (fromUser) {
                         viewModel.setHasChanged(true);
                     }
@@ -1528,7 +1534,7 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
 
         binding.cardSizeResetButton.setOnClickListener(v -> {
             for (int i = 0; i < CardSizePrefs.COUNT; i++) {
-                seeks[i].setProgress(CardSizePrefs.DEFAULT - CardSizePrefs.MIN);
+                seeks[i].setProgress(CardSizePrefs.defaultFor(i) - CardSizePrefs.minFor(i));
             }
             viewModel.setHasChanged(true);
         });

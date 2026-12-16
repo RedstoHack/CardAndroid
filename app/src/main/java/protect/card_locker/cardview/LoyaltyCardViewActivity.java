@@ -694,7 +694,8 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
                     return;
                 }
                 mainLp.width = Math.max(1, Math.min(maxWidth, availableWidth * sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] / 100));
-                mainLp.height = Math.max(1, availableHeight * sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100);
+                int maxHeight = binding.getRoot().getHeight() - mainLp.topMargin - mainLp.bottomMargin;
+                mainLp.height = Math.max(1, Math.min(maxHeight, availableHeight * sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100));
                 binding.mainCardView.setLayoutParams(mainLp);
                 if (!isFullscreen) {
                     // The barcode bitmap depends on the final view size
@@ -702,6 +703,16 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
                 }
             });
         }
+
+        // Vertical position of the barcode card and the header (50 = original place)
+        final float halfScreen = getResources().getDisplayMetrics().heightPixels / 2f;
+        final float barcodeShift = (sizes[CardSizePrefs.INDEX_BARCODE_OFFSET] - 50) / 50f * halfScreen;
+        final float headerShift = (sizes[CardSizePrefs.INDEX_HEADER_OFFSET] - 50) / 50f * halfScreen;
+        binding.mainCardView.setTranslationY(barcodeShift);
+        binding.iconHolder.setTranslationY(headerShift);
+        // If the two overlap after moving, the moved one is drawn on top (the header wins if both moved)
+        binding.cardRow.setTranslationZ(barcodeShift != 0f ? 5 * density : 0f);
+        binding.iconContainer.setTranslationZ(headerShift != 0f ? 20 * density : 0f);
 
         // Header (cover) above the barcode
         final ConstraintLayout.LayoutParams headerLp = (ConstraintLayout.LayoutParams) binding.iconHolder.getLayoutParams();
