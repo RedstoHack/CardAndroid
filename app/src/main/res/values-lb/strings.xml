@@ -85,4 +85,6 @@
     <string name="card_size_header_height">Héicht vum Kaartekapp: %d%%</string>
     <string name="card_size_reset">Gréissten zrécksetzen</string>
     <string name="card_show_bottom_bar">Ënnescht Panel weisen</string>
+    <string name="card_size_barcode_offset">Vertikal Positioun vum Barcode / QR: %d%%</string>
+    <string name="card_size_header_offset">Vertikal Positioun vum Kaartekapp: %d%%</string>
 </resources>

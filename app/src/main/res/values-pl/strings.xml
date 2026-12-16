@@ -374,4 +374,6 @@
     <string name="card_size_header_height">Wysokość nagłówka karty: %d%%</string>
     <string name="card_size_reset">Przywróć rozmiary</string>
     <string name="card_show_bottom_bar">Pokaż dolny panel</string>
+    <string name="card_size_barcode_offset">Pionowe położenie kodu kreskowego / QR: %d%%</string>
+    <string name="card_size_header_offset">Pionowe położenie nagłówka karty: %d%%</string>
 </resources>

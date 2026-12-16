@@ -291,4 +291,6 @@
     <string name="card_size_header_height">Kortelės antraštės aukštis: %d%%</string>
     <string name="card_size_reset">Atkurti dydžius</string>
     <string name="card_show_bottom_bar">Rodyti apatinę juostą</string>
+    <string name="card_size_barcode_offset">Brūkšninio kodo / QR vertikali padėtis: %d%%</string>
+    <string name="card_size_header_offset">Kortelės antraštės vertikali padėtis: %d%%</string>
 </resources>

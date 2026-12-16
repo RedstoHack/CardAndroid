@@ -319,4 +319,6 @@
     <string name="card_size_header_height">Вышыня вокладкі карты: %d%%</string>
     <string name="card_size_reset">Скінуць памеры</string>
     <string name="card_show_bottom_bar">Паказваць ніжнюю панэль</string>
+    <string name="card_size_barcode_offset">Вертыкальнае становішча штрых-кода / QR: %d%%</string>
+    <string name="card_size_header_offset">Вертыкальнае становішча вокладкі карты: %d%%</string>
 </resources>

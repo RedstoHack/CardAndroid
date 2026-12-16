@@ -82,4 +82,6 @@
     <string name="card_size_header_height">ಕಾರ್ಡ್ ಹೆಡರ್ ಎತ್ತರ: %d%%</string>
     <string name="card_size_reset">ಗಾತ್ರಗಳನ್ನು ಮರುಹೊಂದಿಸಿ</string>
     <string name="card_show_bottom_bar">ಕೆಳಗಿನ ಪ್ಯಾನೆಲ್ ತೋರಿಸಿ</string>
+    <string name="card_size_barcode_offset">ಬಾರ್‌ಕೋಡ್ / QR ಲಂಬ ಸ್ಥಾನ: %d%%</string>
+    <string name="card_size_header_offset">ಕಾರ್ಡ್ ಹೆಡರ್ ಲಂಬ ಸ್ಥಾನ: %d%%</string>
 </resources>

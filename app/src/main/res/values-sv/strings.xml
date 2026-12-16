@@ -358,4 +358,6 @@
     <string name="card_size_header_height">Kortrubrikens höjd: %d%%</string>
     <string name="card_size_reset">Återställ storlekar</string>
     <string name="card_show_bottom_bar">Visa nedre panel</string>
+    <string name="card_size_barcode_offset">Lodrät position för streckkod / QR: %d%%</string>
+    <string name="card_size_header_offset">Lodrät position för kortrubrik: %d%%</string>
 </resources>

@@ -70,4 +70,6 @@
     <string name="card_size_header_height">Nautor de l\'en-tèsta de la carta: %d%%</string>
     <string name="card_size_reset">Reïnicializar las talhas</string>
     <string name="card_show_bottom_bar">Afichar lo panèl bas</string>
+    <string name="card_size_barcode_offset">Posicion verticala del còdi de barras / QR: %d%%</string>
+    <string name="card_size_header_offset">Posicion verticala de l\'en-tèsta de la carta: %d%%</string>
 </resources>

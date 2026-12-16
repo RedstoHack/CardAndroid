@@ -308,4 +308,6 @@
     <string name="card_size_header_height">कार्ड हेडर की ऊँचाई: %d%%</string>
     <string name="card_size_reset">आकार रीसेट करें</string>
     <string name="card_show_bottom_bar">निचला पैनल दिखाएँ</string>
+    <string name="card_size_barcode_offset">बारकोड / QR की ऊर्ध्वाधर स्थिति: %d%%</string>
+    <string name="card_size_header_offset">कार्ड हेडर की ऊर्ध्वाधर स्थिति: %d%%</string>
 </resources>

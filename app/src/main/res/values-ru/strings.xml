@@ -374,4 +374,6 @@
     <string name="android_blocked_startup">Android блокирует запуск службы Wear OS</string>
     <string name="view_more">Подробнее</string>
     <string name="card_show_bottom_bar">Показывать нижнюю панель</string>
+    <string name="card_size_barcode_offset">Вертикальное положение штрихкода / QR: %d%%</string>
+    <string name="card_size_header_offset">Вертикальное положение обложки карты: %d%%</string>
 </resources>

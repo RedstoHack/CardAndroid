@@ -350,4 +350,6 @@
     <string name="card_size_header_height">卡片标题栏高度：%d%%</string>
     <string name="card_size_reset">重置大小</string>
     <string name="card_show_bottom_bar">显示底部栏</string>
+    <string name="card_size_barcode_offset">条形码 / 二维码垂直位置：%d%%</string>
+    <string name="card_size_header_offset">卡片标题栏垂直位置：%d%%</string>
 </resources>

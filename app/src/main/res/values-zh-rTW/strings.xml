@@ -349,4 +349,6 @@
     <string name="card_size_header_height">卡片標題列高度：%d%%</string>
     <string name="card_size_reset">重設大小</string>
     <string name="card_show_bottom_bar">顯示底部列</string>
+    <string name="card_size_barcode_offset">條碼 / QR 碼垂直位置：%d%%</string>
+    <string name="card_size_header_offset">卡片標題列垂直位置：%d%%</string>
 </resources>

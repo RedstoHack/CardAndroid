@@ -18,4 +18,6 @@
     <string name="card_size_header_height">Kaartkop-hoogte: %d%%</string>
     <string name="card_size_reset">Stel groottes terug</string>
     <string name="card_show_bottom_bar">Wys onderste paneel</string>
+    <string name="card_size_barcode_offset">Strepieskode / QR vertikale posisie: %d%%</string>
+    <string name="card_size_header_offset">Kaartkop vertikale posisie: %d%%</string>
 </resources>

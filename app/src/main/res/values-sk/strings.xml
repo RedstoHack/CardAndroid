@@ -318,4 +318,6 @@
     <string name="card_size_header_height">Výška hlavičky karty: %d%%</string>
     <string name="card_size_reset">Obnoviť veľkosti</string>
     <string name="card_show_bottom_bar">Zobraziť spodný panel</string>
+    <string name="card_size_barcode_offset">Zvislá poloha čiarového kódu / QR: %d%%</string>
+    <string name="card_size_header_offset">Zvislá poloha hlavičky karty: %d%%</string>
 </resources>
