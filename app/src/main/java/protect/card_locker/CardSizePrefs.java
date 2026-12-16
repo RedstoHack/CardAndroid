@@ -28,7 +28,9 @@ public final class CardSizePrefs {
     }
 
     public static int maxFor(int index) {
-        return index == INDEX_HEADER_HEIGHT ? 150 : 100;
+        // Widths may go up to 150% so the card/cover can stretch almost to the screen edges
+        // (the real width is additionally capped to the screen width when displayed).
+        return index == INDEX_BARCODE_HEIGHT ? 100 : 150;
     }
 
     @NonNull
@@ -66,5 +68,15 @@ public final class CardSizePrefs {
             editor.putInt(cardId + "_" + KEYS[i], Math.max(MIN, Math.min(maxFor(i), sizes[i])));
         }
         editor.apply();
+    }
+
+    public static boolean loadShowBottomBar(@NonNull Context context, int cardId) {
+        return context.getApplicationContext().getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+                .getBoolean(cardId + "_bottombar", true);
+    }
+
+    public static void saveShowBottomBar(@NonNull Context context, int cardId, boolean show) {
+        context.getApplicationContext().getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+                .edit().putBoolean(cardId + "_bottombar", show).apply();
     }
 }

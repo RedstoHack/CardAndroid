@@ -101,6 +101,7 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
     public static final String BUNDLE_TRANSITION_RIGHT = "transition_right";
 
     private long initTime = System.currentTimeMillis();
+    private boolean showBottomBar = true;
 
     private final ListWidget listWidget = new ListWidget();
 
@@ -657,32 +658,50 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
 
     /**
      * Applies the per-card sizes (percent) chosen in the card editor to the header (cover)
-     * and to the barcode/QR card. 100% everywhere restores the original layout.
+     * and to the barcode/QR card, and shows/hides the bottom panel.
+     * 100% everywhere restores the original layout. Widths above 100% stretch the view
+     * over the side buttons, up to the screen edges.
      */
     private void applyCardSizes() {
         final int[] sizes = CardSizePrefs.load(this, loyaltyCardId);
+        final float density = getResources().getDisplayMetrics().density;
+        showBottomBar = CardSizePrefs.loadShowBottomBar(this, loyaltyCardId);
+
+        // Reserve space for the bottom panel only when it is shown
+        ViewGroup.MarginLayoutParams containerLp = (ViewGroup.MarginLayoutParams) binding.container.getLayoutParams();
+        containerLp.bottomMargin = showBottomBar ? Math.round(100 * density) : 0;
+        binding.container.setLayoutParams(containerLp);
 
         // Barcode / QR / images card
-        ConstraintLayout.LayoutParams mainLp = (ConstraintLayout.LayoutParams) binding.mainCardView.getLayoutParams();
+        final ConstraintLayout.LayoutParams mainLp = (ConstraintLayout.LayoutParams) binding.mainCardView.getLayoutParams();
         boolean customMain = !cardNavigator.isEmpty()
                 && (sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] != CardSizePrefs.DEFAULT
                 || sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] != CardSizePrefs.DEFAULT);
-        if (customMain) {
-            mainLp.width = 0;
-            mainLp.height = 0;
-            mainLp.matchConstraintDefaultWidth = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_PERCENT;
-            mainLp.matchConstraintDefaultHeight = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_PERCENT;
-            mainLp.matchConstraintPercentWidth = sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] / 100f;
-            mainLp.matchConstraintPercentHeight = sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100f;
-        } else {
+        if (!customMain) {
             mainLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
             mainLp.height = ViewGroup.LayoutParams.MATCH_PARENT;
-            mainLp.matchConstraintDefaultWidth = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_SPREAD;
-            mainLp.matchConstraintDefaultHeight = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_SPREAD;
-            mainLp.matchConstraintPercentWidth = 1f;
-            mainLp.matchConstraintPercentHeight = 1f;
+            binding.mainCardView.setLayoutParams(mainLp);
+            binding.cardHolder.setTranslationZ(0f);
+        } else {
+            // Draw the card above the side buttons so it can overlap them when widened
+            binding.cardHolder.setTranslationZ(10 * density);
+            runWhenLaidOut(binding.cardHolder, () -> {
+                int margins = mainLp.leftMargin + mainLp.rightMargin;
+                int availableWidth = binding.cardHolder.getWidth() - margins;
+                int availableHeight = binding.cardHolder.getHeight() - mainLp.topMargin - mainLp.bottomMargin;
+                int maxWidth = binding.getRoot().getWidth() - margins;
+                if (availableWidth <= 0 || availableHeight <= 0) {
+                    return;
+                }
+                mainLp.width = Math.max(1, Math.min(maxWidth, availableWidth * sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] / 100));
+                mainLp.height = Math.max(1, availableHeight * sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100);
+                binding.mainCardView.setLayoutParams(mainLp);
+                if (!isFullscreen) {
+                    // The barcode bitmap depends on the final view size
+                    renderCurrentMainImage(true);
+                }
+            });
         }
-        binding.mainCardView.setLayoutParams(mainLp);
 
         // Header (cover) above the barcode
         final ConstraintLayout.LayoutParams headerLp = (ConstraintLayout.LayoutParams) binding.iconHolder.getLayoutParams();
@@ -695,12 +714,14 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
         } else {
             final View headerParent = (View) binding.iconHolder.getParent();
             runWhenLaidOut(headerParent, () -> {
-                int availableWidth = headerParent.getWidth() - headerLp.leftMargin - headerLp.rightMargin;
+                int margins = headerLp.leftMargin + headerLp.rightMargin;
+                int availableWidth = headerParent.getWidth() - margins;
+                int maxWidth = binding.getRoot().getWidth() - margins;
                 if (availableWidth <= 0) {
                     return;
                 }
                 headerLp.dimensionRatio = null;
-                headerLp.width = Math.max(1, availableWidth * sizes[CardSizePrefs.INDEX_HEADER_WIDTH] / 100);
+                headerLp.width = Math.max(1, Math.min(maxWidth, availableWidth * sizes[CardSizePrefs.INDEX_HEADER_WIDTH] / 100));
                 headerLp.height = Math.max(1, Math.round(availableWidth * (53.98f / 85.6f) * sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] / 100f));
                 binding.iconHolder.setLayoutParams(headerLp);
             });
@@ -831,6 +852,9 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
                 menu.findItem(R.id.action_star_unstar).setTitle(R.string.star);
             }
 
+            // The edit button lives in the bottom panel; when that is hidden, offer edit in the menu
+            menu.findItem(R.id.action_edit).setVisible(!showBottomBar);
+
             if (loyaltyCard.archiveStatus != 0) {
                 menu.findItem(R.id.action_unarchive).setVisible(true);
                 menu.findItem(R.id.action_archive).setVisible(false);
@@ -849,6 +873,9 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
 
         if (id == android.R.id.home) {
             finish();
+        } else if (id == R.id.action_edit) {
+            binding.fabEdit.performClick();
+            return true;
         } else if (id == R.id.action_share) {
             try {
                 importURIHelper.startShareIntent(Arrays.asList(loyaltyCard));
@@ -1069,8 +1096,8 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
                 actionBar.show();
             }
 
-            binding.bottomAppBar.setVisibility(View.VISIBLE);
-            binding.fabEdit.setVisibility(View.VISIBLE);
+            binding.bottomAppBar.setVisibility(showBottomBar ? View.VISIBLE : View.GONE);
+            binding.fabEdit.setVisibility(showBottomBar ? View.VISIBLE : View.GONE);
             unsetFullscreenMode();
         }
         Log.d("setFullScreen", "Is full screen enabled? " + enabled + " Zoom Level = " + binding.barcodeScaler.getProgress());

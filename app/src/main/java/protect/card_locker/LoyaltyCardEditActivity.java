@@ -336,6 +336,16 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
                     ? CardSizePrefs.load(this, viewModel.getLoyaltyCardId())
                     : CardSizePrefs.defaults());
         }
+        if (viewModel.getShowBottomBar() == null) {
+            boolean hasStoredCard = viewModel.getUpdateLoyaltyCard() || viewModel.getDuplicateFromLoyaltyCardId();
+            viewModel.setShowBottomBar(!hasStoredCard || viewModel.getLoyaltyCardId() <= 0
+                    || CardSizePrefs.loadShowBottomBar(this, viewModel.getLoyaltyCardId()));
+        }
+        binding.cardShowBottomBarSwitch.setChecked(Boolean.TRUE.equals(viewModel.getShowBottomBar()));
+        binding.cardShowBottomBarSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            viewModel.setShowBottomBar(isChecked);
+            viewModel.setHasChanged(true);
+        });
         setupCardSizeControls();
 
         for (Currency currency : Currency.getAvailableCurrencies()) {
@@ -1590,6 +1600,7 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
         }
 
         CardSizePrefs.save(this, viewModel.getLoyaltyCardId(), viewModel.getCardSizes());
+        CardSizePrefs.saveShowBottomBar(this, viewModel.getLoyaltyCardId(), !Boolean.FALSE.equals(viewModel.getShowBottomBar()));
 
         try {
             Utils.saveCardImage(this, viewModel.getLoyaltyCard().getImageFront(this), viewModel.getLoyaltyCardId(), ImageLocationType.front);

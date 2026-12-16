@@ -27,4 +27,5 @@ class LoyaltyCardEditActivityViewModel : ViewModel() {
 
     // Display sizes in percent: barcode width/height, header width/height
     var cardSizes: IntArray? = null
+    var showBottomBar: Boolean? = null
 }
