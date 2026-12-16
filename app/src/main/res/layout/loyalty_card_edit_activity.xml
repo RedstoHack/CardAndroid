@@ -249,6 +249,71 @@
                         android:text="@string/editBarcode"
                         android:layout_weight="1.0"/>
                 </LinearLayout>
+
+                <!-- Card display sizes -->
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="90dp"
+                    android:id="@+id/cardSizeLayout">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold"
+                        android:text="@string/card_size_title" />
+
+                    <TextView
+                        android:id="@+id/cardSizeBarcodeWidthLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp" />
+                    <SeekBar
+                        android:id="@+id/cardSizeBarcodeWidthSeek"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        android:id="@+id/cardSizeBarcodeHeightLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" />
+                    <SeekBar
+                        android:id="@+id/cardSizeBarcodeHeightSeek"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        android:id="@+id/cardSizeHeaderWidthLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" />
+                    <SeekBar
+                        android:id="@+id/cardSizeHeaderWidthSeek"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        android:id="@+id/cardSizeHeaderHeightLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" />
+                    <SeekBar
+                        android:id="@+id/cardSizeHeaderHeightSeek"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <Button
+                        android:id="@+id/cardSizeResetButton"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/card_size_reset" />
+                </LinearLayout>
             </TableLayout>
             <TableLayout
                 android:id="@+id/optionsPart"
