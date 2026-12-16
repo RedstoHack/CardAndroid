@@ -8,6 +8,7 @@
     android:fitsSystemWindows="false">
 
     <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
@@ -41,6 +42,7 @@
                 android:layout_height="0dp"/>
 
             <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/icon_constraint"
                 android:clipChildren="false"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
