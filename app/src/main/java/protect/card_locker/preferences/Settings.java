@@ -113,6 +113,18 @@ public class Settings {
         return getBoolean(R.string.settings_key_use_volume_keys_navigation, false);
     }
 
+    public static final int DEFAULT_VOLUME_KEYS_DELAY_MS = 500;
+
+    public int getVolumeKeysDelayMs() {
+        String value = getString(R.string.settings_key_volume_keys_delay, String.valueOf(DEFAULT_VOLUME_KEYS_DELAY_MS));
+        try {
+            int parsed = Integer.parseInt(value.trim());
+            return Math.max(0, Math.min(10000, parsed));
+        } catch (NumberFormatException e) {
+            return DEFAULT_VOLUME_KEYS_DELAY_MS;
+        }
+    }
+
     public boolean getWearSyncEnabled() {
         return getBoolean(R.string.settings_key_wear_sync, false);
     }

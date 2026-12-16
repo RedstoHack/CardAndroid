@@ -27,6 +27,7 @@ import android.view.WindowManager;
 import android.widget.ArrayAdapter;
 import android.widget.AutoCompleteTextView;
 import android.widget.Button;
+import android.widget.SeekBar;
 import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
@@ -328,6 +329,14 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
             }
             viewModel.setInitialized(true);
         }
+
+        if (viewModel.getCardSizes() == null) {
+            boolean hasStoredCard = viewModel.getUpdateLoyaltyCard() || viewModel.getDuplicateFromLoyaltyCardId();
+            viewModel.setCardSizes(hasStoredCard && viewModel.getLoyaltyCardId() > 0
+                    ? CardSizePrefs.load(this, viewModel.getLoyaltyCardId())
+                    : CardSizePrefs.defaults());
+        }
+        setupCardSizeControls();
 
         for (Currency currency : Currency.getAvailableCurrencies()) {
             currencies.put(currency.getSymbol(), currency);
@@ -1461,6 +1470,60 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
         return maxDateCalendar.getTimeInMillis();
     }
 
+    private void setupCardSizeControls() {
+        final SeekBar[] seeks = {
+                binding.cardSizeBarcodeWidthSeek,
+                binding.cardSizeBarcodeHeightSeek,
+                binding.cardSizeHeaderWidthSeek,
+                binding.cardSizeHeaderHeightSeek
+        };
+        final TextView[] labels = {
+                binding.cardSizeBarcodeWidthLabel,
+                binding.cardSizeBarcodeHeightLabel,
+                binding.cardSizeHeaderWidthLabel,
+                binding.cardSizeHeaderHeightLabel
+        };
+        final int[] labelRes = {
+                R.string.card_size_barcode_width,
+                R.string.card_size_barcode_height,
+                R.string.card_size_header_width,
+                R.string.card_size_header_height
+        };
+
+        for (int i = 0; i < CardSizePrefs.COUNT; i++) {
+            final int index = i;
+            seeks[i].setMax(CardSizePrefs.maxFor(i) - CardSizePrefs.MIN);
+            seeks[i].setProgress(viewModel.getCardSizes()[i] - CardSizePrefs.MIN);
+            labels[i].setText(getString(labelRes[i], viewModel.getCardSizes()[i]));
+            seeks[i].setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+                @Override
+                public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
+                    int value = CardSizePrefs.MIN + progress;
+                    viewModel.getCardSizes()[index] = value;
+                    labels[index].setText(getString(labelRes[index], value));
+                    if (fromUser) {
+                        viewModel.setHasChanged(true);
+                    }
+                }
+
+                @Override
+                public void onStartTrackingTouch(SeekBar seekBar) {
+                }
+
+                @Override
+                public void onStopTrackingTouch(SeekBar seekBar) {
+                }
+            });
+        }
+
+        binding.cardSizeResetButton.setOnClickListener(v -> {
+            for (int i = 0; i < CardSizePrefs.COUNT; i++) {
+                seeks[i].setProgress(CardSizePrefs.DEFAULT - CardSizePrefs.MIN);
+            }
+            viewModel.setHasChanged(true);
+        });
+    }
+
     private void doSave() {
         if (isFinishing()) {
             // If we are done saving, ignore any queued up save button presses
@@ -1525,6 +1588,8 @@ public class LoyaltyCardEditActivity extends CatimaAppCompatActivity implements 
         } else {
             viewModel.setLoyaltyCardId((int) DBHelper.insertLoyaltyCard(mDatabase, this, viewModel.getLoyaltyCard().store, viewModel.getLoyaltyCard().note, viewModel.getLoyaltyCard().validFrom, viewModel.getLoyaltyCard().expiry, viewModel.getLoyaltyCard().balance, viewModel.getLoyaltyCard().balanceType, viewModel.getLoyaltyCard().cardId, viewModel.getLoyaltyCard().barcodeId, viewModel.getLoyaltyCard().barcodeType, viewModel.getLoyaltyCard().barcodeEncoding, viewModel.getLoyaltyCard().headerColor, 0, null, 0));
         }
+
+        CardSizePrefs.save(this, viewModel.getLoyaltyCardId(), viewModel.getCardSizes());
 
         try {
             Utils.saveCardImage(this, viewModel.getLoyaltyCard().getImageFront(this), viewModel.getLoyaltyCardId(), ImageLocationType.front);

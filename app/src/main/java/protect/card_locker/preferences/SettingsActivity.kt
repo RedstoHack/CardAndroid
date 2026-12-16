@@ -11,6 +11,8 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
+import android.text.InputType
+import android.widget.Toast
 import android.view.LayoutInflater
 import android.view.View
 import android.view.MenuItem
@@ -21,6 +23,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.ContextCompat
 import androidx.core.os.LocaleListCompat
+import androidx.preference.EditTextPreference
 import androidx.preference.ListPreference
 import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
@@ -148,12 +151,34 @@ class SettingsActivity : CatimaAppCompatActivity() {
             // Load the preferences from an XML resource
             addPreferencesFromResource(R.xml.preferences)
 
+            setupVolumeKeysDelayPreference()
             setupThemePreference()
             setupOledDarkPreference()
             setupLocalePreference()
             setupCrashReporterPreference()
             setupWearSyncPreference()
             setupWearSyncDevicePreferences()
+        }
+
+        private fun setupVolumeKeysDelayPreference() {
+            val delayPreference = findPreference<EditTextPreference>(getString(R.string.settings_key_volume_keys_delay)) ?: return
+
+            delayPreference.setOnBindEditTextListener { editText ->
+                editText.inputType = InputType.TYPE_CLASS_NUMBER
+                editText.setSelection(editText.text.length)
+            }
+            delayPreference.summaryProvider = Preference.SummaryProvider<EditTextPreference> { preference ->
+                getString(R.string.settings_volume_keys_delay_summary, preference.text ?: "500")
+            }
+            delayPreference.setOnPreferenceChangeListener { _, newValue ->
+                val value = (newValue as? String)?.trim()?.toIntOrNull()
+                if (value == null || value < 0 || value > 10000) {
+                    Toast.makeText(requireContext(), R.string.settings_volume_keys_delay_invalid, Toast.LENGTH_SHORT).show()
+                    false
+                } else {
+                    true
+                }
+            }
         }
 
         private fun setupThemePreference() {

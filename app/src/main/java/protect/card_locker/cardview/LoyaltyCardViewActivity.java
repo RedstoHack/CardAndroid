@@ -20,6 +20,7 @@ import android.view.KeyEvent;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
+import android.view.ViewTreeObserver;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowInsets;
@@ -35,6 +36,7 @@ import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.ActionBar;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.widget.Toolbar;
+import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.core.graphics.BlendModeColorFilterCompat;
 import androidx.core.graphics.BlendModeCompat;
 import androidx.core.graphics.ColorUtils;
@@ -111,12 +113,12 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
     public boolean onKeyDown(int keyCode, KeyEvent event) {
         if (settings.useVolumeKeysForNavigation()) {
             if (keyCode == KeyEvent.KEYCODE_VOLUME_UP) {
-                if (initTime < (System.currentTimeMillis() - 1000)) {
+                if (initTime < (System.currentTimeMillis() - settings.getVolumeKeysDelayMs())) {
                     navigateToAdjacentCard(AdjacentCardDirection.PREVIOUS);
                 }
                 return true;
             } else if (keyCode == KeyEvent.KEYCODE_VOLUME_DOWN) {
-                if (initTime < (System.currentTimeMillis() - 1000)) {
+                if (initTime < (System.currentTimeMillis() - settings.getVolumeKeysDelayMs())) {
                     navigateToAdjacentCard(AdjacentCardDirection.NEXT);
                 }
                 return true;
@@ -648,8 +650,77 @@ public class LoyaltyCardViewActivity extends CatimaAppCompatActivity implements 
     private void refreshDisplayedCardMedia() {
         cardNavigator = createCardNavigator(isBarcodeSupported());
         setStateBasedOnImageTypes();
+        applyCardSizes();
         // Call correct drawMainImage
         setFullscreen(isFullscreen);
+    }
+
+    /**
+     * Applies the per-card sizes (percent) chosen in the card editor to the header (cover)
+     * and to the barcode/QR card. 100% everywhere restores the original layout.
+     */
+    private void applyCardSizes() {
+        final int[] sizes = CardSizePrefs.load(this, loyaltyCardId);
+
+        // Barcode / QR / images card
+        ConstraintLayout.LayoutParams mainLp = (ConstraintLayout.LayoutParams) binding.mainCardView.getLayoutParams();
+        boolean customMain = !cardNavigator.isEmpty()
+                && (sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] != CardSizePrefs.DEFAULT
+                || sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] != CardSizePrefs.DEFAULT);
+        if (customMain) {
+            mainLp.width = 0;
+            mainLp.height = 0;
+            mainLp.matchConstraintDefaultWidth = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_PERCENT;
+            mainLp.matchConstraintDefaultHeight = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_PERCENT;
+            mainLp.matchConstraintPercentWidth = sizes[CardSizePrefs.INDEX_BARCODE_WIDTH] / 100f;
+            mainLp.matchConstraintPercentHeight = sizes[CardSizePrefs.INDEX_BARCODE_HEIGHT] / 100f;
+        } else {
+            mainLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
+            mainLp.height = ViewGroup.LayoutParams.MATCH_PARENT;
+            mainLp.matchConstraintDefaultWidth = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_SPREAD;
+            mainLp.matchConstraintDefaultHeight = ConstraintLayout.LayoutParams.MATCH_CONSTRAINT_SPREAD;
+            mainLp.matchConstraintPercentWidth = 1f;
+            mainLp.matchConstraintPercentHeight = 1f;
+        }
+        binding.mainCardView.setLayoutParams(mainLp);
+
+        // Header (cover) above the barcode
+        final ConstraintLayout.LayoutParams headerLp = (ConstraintLayout.LayoutParams) binding.iconHolder.getLayoutParams();
+        if (sizes[CardSizePrefs.INDEX_HEADER_WIDTH] == CardSizePrefs.DEFAULT
+                && sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] == CardSizePrefs.DEFAULT) {
+            headerLp.width = ViewGroup.LayoutParams.MATCH_PARENT;
+            headerLp.height = 0;
+            headerLp.dimensionRatio = "85.6:53.98";
+            binding.iconHolder.setLayoutParams(headerLp);
+        } else {
+            final View headerParent = (View) binding.iconHolder.getParent();
+            runWhenLaidOut(headerParent, () -> {
+                int availableWidth = headerParent.getWidth() - headerLp.leftMargin - headerLp.rightMargin;
+                if (availableWidth <= 0) {
+                    return;
+                }
+                headerLp.dimensionRatio = null;
+                headerLp.width = Math.max(1, availableWidth * sizes[CardSizePrefs.INDEX_HEADER_WIDTH] / 100);
+                headerLp.height = Math.max(1, Math.round(availableWidth * (53.98f / 85.6f) * sizes[CardSizePrefs.INDEX_HEADER_HEIGHT] / 100f));
+                binding.iconHolder.setLayoutParams(headerLp);
+            });
+        }
+    }
+
+    private void runWhenLaidOut(final View view, final Runnable action) {
+        if (view.getWidth() > 0 && !view.isLayoutRequested()) {
+            action.run();
+            return;
+        }
+        view.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() {
+            @Override
+            public void onGlobalLayout() {
+                if (view.getWidth() > 0) {
+                    view.getViewTreeObserver().removeOnGlobalLayoutListener(this);
+                    action.run();
+                }
+            }
+        });
     }
 
     private boolean isBarcodeSupported() {
