@@ -357,4 +357,5 @@
     <string name="card_size_header_width">Breite des Kartenkopfs: %d%%</string>
     <string name="card_size_header_height">Höhe des Kartenkopfs: %d%%</string>
     <string name="card_size_reset">Größen zurücksetzen</string>
+    <string name="card_show_bottom_bar">Untere Leiste anzeigen</string>
 </resources>

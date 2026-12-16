@@ -318,4 +318,5 @@
     <string name="card_size_header_width">Lățimea antetului cardului: %d%%</string>
     <string name="card_size_header_height">Înălțimea antetului cardului: %d%%</string>
     <string name="card_size_reset">Resetează dimensiunile</string>
+    <string name="card_show_bottom_bar">Afișează panoul de jos</string>
 </resources>

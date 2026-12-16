@@ -22,4 +22,5 @@
     <string name="card_size_header_width">רוחב כותרת הכרטיס: %d%%</string>
     <string name="card_size_header_height">גובה כותרת הכרטיס: %d%%</string>
     <string name="card_size_reset">איפוס גדלים</string>
+    <string name="card_show_bottom_bar">הצגת הסרגל התחתון</string>
 </resources>

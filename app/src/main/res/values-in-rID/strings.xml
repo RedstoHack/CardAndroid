@@ -347,4 +347,5 @@
     <string name="card_size_header_width">Lebar header kartu: %d%%</string>
     <string name="card_size_header_height">Tinggi header kartu: %d%%</string>
     <string name="card_size_reset">Setel ulang ukuran</string>
+    <string name="card_show_bottom_bar">Tampilkan panel bawah</string>
 </resources>

@@ -69,4 +69,5 @@
     <string name="card_size_header_width">Largor de l\'en-tèsta de la carta: %d%%</string>
     <string name="card_size_header_height">Nautor de l\'en-tèsta de la carta: %d%%</string>
     <string name="card_size_reset">Reïnicializar las talhas</string>
+    <string name="card_show_bottom_bar">Afichar lo panèl bas</string>
 </resources>

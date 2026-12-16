@@ -54,4 +54,5 @@
     <string name="card_size_header_width">Anchor de la testera de la tarxeta: %d%%</string>
     <string name="card_size_header_height">Altor de la testera de la tarxeta: %d%%</string>
     <string name="card_size_reset">Reaniciar tamaños</string>
+    <string name="card_show_bottom_bar">Amosar el panel d\'abaxo</string>
 </resources>

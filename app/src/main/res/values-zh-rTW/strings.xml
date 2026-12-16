@@ -348,4 +348,5 @@
     <string name="card_size_header_width">卡片標題列寬度：%d%%</string>
     <string name="card_size_header_height">卡片標題列高度：%d%%</string>
     <string name="card_size_reset">重設大小</string>
+    <string name="card_show_bottom_bar">顯示底部列</string>
 </resources>

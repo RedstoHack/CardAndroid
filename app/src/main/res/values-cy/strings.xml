@@ -13,4 +13,5 @@
     <string name="card_size_header_width">Lled pennawd y cerdyn: %d%%</string>
     <string name="card_size_header_height">Uchder pennawd y cerdyn: %d%%</string>
     <string name="card_size_reset">Ailosod meintiau</string>
+    <string name="card_show_bottom_bar">Dangos y panel gwaelod</string>
 </resources>

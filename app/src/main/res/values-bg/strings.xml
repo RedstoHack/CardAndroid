@@ -342,4 +342,5 @@
     <string name="card_size_header_width">Ширина на заглавната част на картата: %d%%</string>
     <string name="card_size_header_height">Височина на заглавната част на картата: %d%%</string>
     <string name="card_size_reset">Нулиране на размерите</string>
+    <string name="card_show_bottom_bar">Показване на долния панел</string>
 </resources>

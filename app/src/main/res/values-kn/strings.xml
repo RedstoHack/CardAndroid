@@ -81,4 +81,5 @@
     <string name="card_size_header_width">ಕಾರ್ಡ್ ಹೆಡರ್ ಅಗಲ: %d%%</string>
     <string name="card_size_header_height">ಕಾರ್ಡ್ ಹೆಡರ್ ಎತ್ತರ: %d%%</string>
     <string name="card_size_reset">ಗಾತ್ರಗಳನ್ನು ಮರುಹೊಂದಿಸಿ</string>
+    <string name="card_show_bottom_bar">ಕೆಳಗಿನ ಪ್ಯಾನೆಲ್ ತೋರಿಸಿ</string>
 </resources>

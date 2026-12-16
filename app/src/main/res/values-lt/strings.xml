@@ -290,4 +290,5 @@
     <string name="card_size_header_width">Kortelės antraštės plotis: %d%%</string>
     <string name="card_size_header_height">Kortelės antraštės aukštis: %d%%</string>
     <string name="card_size_reset">Atkurti dydžius</string>
+    <string name="card_show_bottom_bar">Rodyti apatinę juostą</string>
 </resources>

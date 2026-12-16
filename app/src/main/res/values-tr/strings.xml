@@ -356,4 +356,5 @@
     <string name="card_size_header_width">Kart başlığı genişliği: %d%%</string>
     <string name="card_size_header_height">Kart başlığı yüksekliği: %d%%</string>
     <string name="card_size_reset">Boyutları sıfırla</string>
+    <string name="card_show_bottom_bar">Alt paneli göster</string>
 </resources>

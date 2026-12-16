@@ -307,4 +307,5 @@
     <string name="card_size_header_width">कार्ड हेडर की चौड़ाई: %d%%</string>
     <string name="card_size_header_height">कार्ड हेडर की ऊँचाई: %d%%</string>
     <string name="card_size_reset">आकार रीसेट करें</string>
+    <string name="card_show_bottom_bar">निचला पैनल दिखाएँ</string>
 </resources>

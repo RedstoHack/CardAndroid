@@ -313,4 +313,5 @@
     <string name="card_size_header_width">Širina zaglavlja kartice: %d%%</string>
     <string name="card_size_header_height">Visina zaglavlja kartice: %d%%</string>
     <string name="card_size_reset">Poništi veličine</string>
+    <string name="card_show_bottom_bar">Prikaži donji panel</string>
 </resources>

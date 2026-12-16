@@ -112,4 +112,5 @@
     <string name="card_size_header_width">Breidd spjaldshauss: %d%%</string>
     <string name="card_size_header_height">Hæð spjaldshauss: %d%%</string>
     <string name="card_size_reset">Endurstilla stærðir</string>
+    <string name="card_show_bottom_bar">Sýna neðra spjald</string>
 </resources>

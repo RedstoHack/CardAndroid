@@ -357,4 +357,5 @@
     <string name="card_size_header_width">Chiều rộng tiêu đề thẻ: %d%%</string>
     <string name="card_size_header_height">Chiều cao tiêu đề thẻ: %d%%</string>
     <string name="card_size_reset">Đặt lại kích thước</string>
+    <string name="card_show_bottom_bar">Hiện thanh dưới</string>
 </resources>

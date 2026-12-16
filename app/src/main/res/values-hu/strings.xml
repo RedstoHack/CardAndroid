@@ -352,4 +352,5 @@
     <string name="card_size_header_width">Kártyafejléc szélessége: %d%%</string>
     <string name="card_size_header_height">Kártyafejléc magassága: %d%%</string>
     <string name="card_size_reset">Méretek visszaállítása</string>
+    <string name="card_show_bottom_bar">Alsó panel megjelenítése</string>
 </resources>

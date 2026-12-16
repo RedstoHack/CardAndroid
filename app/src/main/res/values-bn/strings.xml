@@ -78,4 +78,5 @@
     <string name="card_size_header_width">কার্ড হেডারের প্রস্থ: %d%%</string>
     <string name="card_size_header_height">কার্ড হেডারের উচ্চতা: %d%%</string>
     <string name="card_size_reset">আকার রিসেট করুন</string>
+    <string name="card_show_bottom_bar">নিচের প্যানেল দেখান</string>
 </resources>

@@ -356,4 +356,5 @@
     <string name="card_size_header_width">Kortin otsikon leveys: %d%%</string>
     <string name="card_size_header_height">Kortin otsikon korkeus: %d%%</string>
     <string name="card_size_reset">Palauta koot</string>
+    <string name="card_show_bottom_bar">Näytä alapaneeli</string>
 </resources>

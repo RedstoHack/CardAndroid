@@ -36,4 +36,5 @@
     <string name="card_size_header_width">Lapad ng header ng card: %d%%</string>
     <string name="card_size_header_height">Taas ng header ng card: %d%%</string>
     <string name="card_size_reset">I-reset ang mga laki</string>
+    <string name="card_show_bottom_bar">Ipakita ang panel sa ibaba</string>
 </resources>

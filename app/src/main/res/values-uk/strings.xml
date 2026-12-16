@@ -343,4 +343,5 @@
     <string name="card_size_header_width">Ширина заголовка картки: %d%%</string>
     <string name="card_size_header_height">Висота заголовка картки: %d%%</string>
     <string name="card_size_reset">Скинути розміри</string>
+    <string name="card_show_bottom_bar">Показувати нижню панель</string>
 </resources>

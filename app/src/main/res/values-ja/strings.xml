@@ -348,4 +348,5 @@
     <string name="card_size_header_width">カードヘッダーの幅：%d%%</string>
     <string name="card_size_header_height">カードヘッダーの高さ：%d%%</string>
     <string name="card_size_reset">サイズをリセット</string>
+    <string name="card_show_bottom_bar">下部パネルを表示</string>
 </resources>

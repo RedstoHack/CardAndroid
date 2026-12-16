@@ -357,4 +357,5 @@
     <string name="card_size_header_width">Kaardi päise laius: %d%%</string>
     <string name="card_size_header_height">Kaardi päise kõrgus: %d%%</string>
     <string name="card_size_reset">Lähtesta suurused</string>
+    <string name="card_show_bottom_bar">Kuva alumine paneel</string>
 </resources>

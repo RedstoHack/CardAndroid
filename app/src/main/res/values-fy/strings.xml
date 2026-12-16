@@ -9,4 +9,5 @@
     <string name="card_size_header_width">Breedte fan de kaartkop: %d%%</string>
     <string name="card_size_header_height">Hichte fan de kaartkop: %d%%</string>
     <string name="card_size_reset">Grutte weromsette</string>
+    <string name="card_show_bottom_bar">Ûnderste paniel sjen litte</string>
 </resources>

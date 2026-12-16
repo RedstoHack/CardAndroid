@@ -356,4 +356,5 @@
     <string name="card_size_header_width">Largura da cabeceira da tarxeta: %d%%</string>
     <string name="card_size_header_height">Altura da cabeceira da tarxeta: %d%%</string>
     <string name="card_size_reset">Restablecer tamaños</string>
+    <string name="card_show_bottom_bar">Mostrar o panel inferior</string>
 </resources>

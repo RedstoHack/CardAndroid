@@ -364,4 +364,5 @@
     <string name="card_size_header_width">Kartes galvenes platums: %d%%</string>
     <string name="card_size_header_height">Kartes galvenes augstums: %d%%</string>
     <string name="card_size_reset">Atiestatīt izmērus</string>
+    <string name="card_show_bottom_bar">Rādīt apakšējo paneli</string>
 </resources>

@@ -290,4 +290,5 @@
     <string name="card_size_header_width">Amplada de la capçalera de la targeta: %d%%</string>
     <string name="card_size_header_height">Alçada de la capçalera de la targeta: %d%%</string>
     <string name="card_size_reset">Restableix les mides</string>
+    <string name="card_show_bottom_bar">Mostra el tauler inferior</string>
 </resources>

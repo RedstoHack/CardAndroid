@@ -367,4 +367,5 @@
     <string name="card_size_header_width">Šířka záhlaví karty: %d%%</string>
     <string name="card_size_header_height">Výška záhlaví karty: %d%%</string>
     <string name="card_size_reset">Obnovit velikosti</string>
+    <string name="card_show_bottom_bar">Zobrazit spodní panel</string>
 </resources>

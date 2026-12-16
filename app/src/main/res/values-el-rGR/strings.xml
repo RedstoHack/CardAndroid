@@ -357,4 +357,5 @@
     <string name="card_size_header_width">Πλάτος κεφαλίδας κάρτας: %d%%</string>
     <string name="card_size_header_height">Ύψος κεφαλίδας κάρτας: %d%%</string>
     <string name="card_size_reset">Επαναφορά μεγεθών</string>
+    <string name="card_show_bottom_bar">Εμφάνιση κάτω πάνελ</string>
 </resources>

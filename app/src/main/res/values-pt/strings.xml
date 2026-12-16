@@ -364,4 +364,5 @@
     <string name="card_size_header_width">Largura do cabeçalho do cartão: %d%%</string>
     <string name="card_size_header_height">Altura do cabeçalho do cartão: %d%%</string>
     <string name="card_size_reset">Redefinir tamanhos</string>
+    <string name="card_show_bottom_bar">Mostrar painel inferior</string>
 </resources>

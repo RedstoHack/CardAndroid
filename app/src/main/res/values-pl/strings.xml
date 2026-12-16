@@ -373,4 +373,5 @@
     <string name="card_size_header_width">Szerokość nagłówka karty: %d%%</string>
     <string name="card_size_header_height">Wysokość nagłówka karty: %d%%</string>
     <string name="card_size_reset">Przywróć rozmiary</string>
+    <string name="card_show_bottom_bar">Pokaż dolny panel</string>
 </resources>

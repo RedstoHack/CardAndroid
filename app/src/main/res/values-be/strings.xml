@@ -318,4 +318,5 @@
     <string name="card_size_header_width">Шырыня вокладкі карты: %d%%</string>
     <string name="card_size_header_height">Вышыня вокладкі карты: %d%%</string>
     <string name="card_size_reset">Скінуць памеры</string>
+    <string name="card_show_bottom_bar">Паказваць ніжнюю панэль</string>
 </resources>

@@ -278,4 +278,5 @@
     <string name="card_size_header_width">Larĝo de la kartokapo: %d%%</string>
     <string name="card_size_header_height">Alto de la kartokapo: %d%%</string>
     <string name="card_size_reset">Restarigi grandecojn</string>
+    <string name="card_show_bottom_bar">Montri malsupran panelon</string>
 </resources>

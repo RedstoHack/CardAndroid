@@ -365,4 +365,5 @@
     <string name="card_size_header_width">Largeur de l\'en-tête de la carte : %d%%</string>
     <string name="card_size_header_height">Hauteur de l\'en-tête de la carte : %d%%</string>
     <string name="card_size_reset">Réinitialiser les tailles</string>
+    <string name="card_show_bottom_bar">Afficher le panneau inférieur</string>
 </resources>

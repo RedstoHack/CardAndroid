@@ -349,4 +349,5 @@
     <string name="card_size_header_width">카드 헤더 너비: %d%%</string>
     <string name="card_size_header_height">카드 헤더 높이: %d%%</string>
     <string name="card_size_reset">크기 초기화</string>
+    <string name="card_show_bottom_bar">하단 패널 표시</string>
 </resources>

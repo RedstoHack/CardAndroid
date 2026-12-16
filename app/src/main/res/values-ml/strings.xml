@@ -61,4 +61,5 @@
     <string name="card_size_header_width">കാർഡ് ഹെഡർ വീതി: %d%%</string>
     <string name="card_size_header_height">കാർഡ് ഹെഡർ ഉയരം: %d%%</string>
     <string name="card_size_reset">വലുപ്പങ്ങൾ പുനഃസജ്ജമാക്കുക</string>
+    <string name="card_show_bottom_bar">താഴത്തെ പാനൽ കാണിക്കുക</string>
 </resources>

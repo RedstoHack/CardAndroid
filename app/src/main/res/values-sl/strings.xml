@@ -372,4 +372,5 @@
     <string name="card_size_header_width">Širina glave kartice: %d%%</string>
     <string name="card_size_header_height">Višina glave kartice: %d%%</string>
     <string name="card_size_reset">Ponastavi velikosti</string>
+    <string name="card_show_bottom_bar">Pokaži spodnjo vrstico</string>
 </resources>

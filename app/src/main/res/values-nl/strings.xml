@@ -357,4 +357,5 @@
     <string name="card_size_header_width">Breedte van de kaartkop: %d%%</string>
     <string name="card_size_header_height">Hoogte van de kaartkop: %d%%</string>
     <string name="card_size_reset">Groottes herstellen</string>
+    <string name="card_show_bottom_bar">Onderste balk tonen</string>
 </resources>

@@ -379,4 +379,5 @@
     <string name="card_size_header_width">عرض رأس البطاقة: %d%%</string>
     <string name="card_size_header_height">ارتفاع رأس البطاقة: %d%%</string>
     <string name="card_size_reset">إعادة ضبط الأحجام</string>
+    <string name="card_show_bottom_bar">إظهار اللوحة السفلية</string>
 </resources>

@@ -311,4 +311,5 @@
     <string name="card_size_header_width">அட்டை தலைப்பின் அகலம்: %d%%</string>
     <string name="card_size_header_height">அட்டை தலைப்பின் உயரம்: %d%%</string>
     <string name="card_size_reset">அளவுகளை மீட்டமை</string>
+    <string name="card_show_bottom_bar">கீழ் பலகத்தைக் காட்டு</string>
 </resources>

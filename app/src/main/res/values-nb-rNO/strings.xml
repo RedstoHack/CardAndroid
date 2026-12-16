@@ -355,4 +355,5 @@
     <string name="card_size_header_width">Bredde på kortoverskriften: %d%%</string>
     <string name="card_size_header_height">Høyde på kortoverskriften: %d%%</string>
     <string name="card_size_reset">Tilbakestill størrelser</string>
+    <string name="card_show_bottom_bar">Vis nedre panel</string>
 </resources>

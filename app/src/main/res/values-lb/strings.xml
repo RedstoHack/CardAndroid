@@ -84,4 +84,5 @@
     <string name="card_size_header_width">Breet vum Kaartekapp: %d%%</string>
     <string name="card_size_header_height">Héicht vum Kaartekapp: %d%%</string>
     <string name="card_size_reset">Gréissten zrécksetzen</string>
+    <string name="card_show_bottom_bar">Ënnescht Panel weisen</string>
 </resources>
