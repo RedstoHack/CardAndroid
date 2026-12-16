@@ -306,6 +306,26 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content" />
 
+                    <TextView
+                        android:id="@+id/cardSizeBarcodeOffsetLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" />
+                    <SeekBar
+                        android:id="@+id/cardSizeBarcodeOffsetSeek"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        android:id="@+id/cardSizeHeaderOffsetLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" />
+                    <SeekBar
+                        android:id="@+id/cardSizeHeaderOffsetSeek"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
                     <Button
                         android:id="@+id/cardSizeResetButton"
                         style="?attr/materialButtonOutlinedStyle"
